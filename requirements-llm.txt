@@ -1,0 +1,7 @@
+# Retrieval + agents (Field 2). Ollama itself is installed separately (ollama.com).
+-r requirements.txt
+sentence-transformers
+faiss-cpu
+langgraph
+pydantic>=2
+streamlit

@@ -1,0 +1,6 @@
+# Vision + tabular models (Field 2). Install PyTorch from pytorch.org first for your CUDA/CPU setup.
+-r requirements.txt
+torch
+torchvision
+xgboost>=2.0
+wandb          # or: mlflow

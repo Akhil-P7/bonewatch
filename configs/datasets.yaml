@@ -1,0 +1,64 @@
+# Mirror of the workbook's Dataset_Registry (workbook is the source of truth for verdicts).
+# access: direct = script can download; manual = browser/account needed.
+datasets:
+  D-01:
+    name: Knee X-ray Osteoporosis Database (Wani & Arora, 2021)
+    url: https://data.mendeley.com/datasets/fxjm8fb6mw/2
+    doi: 10.17632/fxjm8fb6mw.2
+    licence: CC BY 4.0
+    access: manual
+    instructions: |
+      1. Open the page above and click "Download All" (a free Mendeley account may be asked for).
+      2. Unzip into data/raw/D-01/ .
+      3. Record the folder layout and every file name in the workbook (Dataset_Audit check 1-2).
+      4. The dataset description says it also holds clinical factors (age, gender, menopause age,
+         diabetes, thyroid disease, fracture history, lifestyle) and QUS T-scores per participant.
+         Find that table and profile it:  python -m bonewatch.data.profile_table <file>
+  D-02:
+    name: Multi-Class Knee Osteoporosis X-Ray Dataset (Kaggle)
+    url: https://www.kaggle.com/datasets/mohamedgobara/multi-class-knee-osteoporosis-x-ray-dataset
+    licence: CHECK on the Kaggle page
+    access: manual
+    instructions: |
+      Option A (browser): open the page, sign in, click Download, unzip into data/raw/D-02/ .
+      Option B (CLI): pip install kaggle; put your API token (kaggle.json from Account > Create New Token)
+      in ~/.kaggle/ ; then
+        kaggle datasets download -d mohamedgobara/multi-class-knee-osteoporosis-x-ray-dataset -p data/raw/D-02 --unzip
+      Do NOT train on it until audit checks 2 and 6 are done (label provenance, duplicates).
+  D-03:
+    name: Digital Knee X-ray Images (Gornale & Patravali, 2020)
+    url: https://data.mendeley.com/datasets/t9ndx37v5h/1
+    licence: CHECK on the dataset page
+    access: manual
+    instructions: |
+      "Download All" on the page; unzip into data/raw/D-03/ . Labels are Kellgren-Lawrence osteoarthritis
+      grades, NOT osteoporosis. Used only to trace where D-02 images came from (hash comparison).
+  D-04:
+    name: Arak Bone Densitometry Dataset (medRxiv preprint, 2025)
+    url: https://www.medrxiv.org/content/10.1101/2025.01.25.24319689v1.full
+    licence: CHECK (not stated in the preprint text)
+    access: manual
+    instructions: |
+      The preprint says the data is a tabular file (17 columns) plus a folder "Image" of 4,020 PNG files named
+      by the patient key IDENTIFY1. Find the download link on the medRxiv page (data availability section or
+      supplementary material), or email the corresponding author via your supervisor if it is dead.
+      Download it IMMEDIATELY and keep a local mirror; informal links disappear.
+      Unzip images into data/raw/D-04/Image/ and the table into data/raw/D-04/ .
+  D-05:
+    name: OSSEUS dataset (Zenodo, Brazil)
+    url: https://zenodo.org/records/14259374
+    doi: 10.5281/zenodo.14259374
+    licence: CC BY 4.0
+    access: direct
+    files:
+      - name: osseus_dataset.csv
+        url: https://zenodo.org/records/14259374/files/osseus_dataset.csv?download=1
+        md5: a5a4580cf03ef4e2d787968805df4323
+  D-06:
+    name: Osteoarthritis Initiative (OAI)
+    url: https://nda.nih.gov/oai
+    licence: NIH data use agreement
+    access: manual
+    instructions: |
+      Needs NIH NDA registration plus an institutional signing official (your university). Ask Ms. Tyagi
+      to start the request. Not on the critical path.

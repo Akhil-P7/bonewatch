@@ -1,0 +1,15 @@
+# Core data tooling (Field 3) - enough to run the audit and tests
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+pillow>=10.0
+imagehash>=4.3
+pyyaml>=6.0
+openpyxl>=3.1
+matplotlib>=3.7
+tqdm>=4.66
+pytest>=7.4
+ruff>=0.4
+pre-commit>=3.5
+nbformat>=5.9
+jupyter>=1.0
