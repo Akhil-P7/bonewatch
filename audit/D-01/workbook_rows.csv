@@ -1,0 +1,7 @@
+Audit ID,Dataset,Check #,Check,Result,Evidence (file / notebook link),Status,Owner,Date
+AU-01,D-01,1,Source and licence,Mendeley V2 lists CC BY 4.0. Bundled README restricts use to noncommercial research.,audit/D-01/source.md,Needs human,,2026-12-06
+AU-02,D-01,2,Label provenance,"QUS T-scores. Sheet2!AB65:AB241 classifies T ≤ −2.5 as osteoporosis, −2.5 < T ≤ −1 as osteopenia, T > −1 as normal. Operator and device model: NOT FOUND.",audit/D-01/label_provenance.md,Needs human,,2026-12-06
+AU-03,D-01,3,Image and measurement sites,All 9 sampled images appear frontal knee radiographs. QUS acquisition site: NOT FOUND. Cannot establish a knee/heel mismatch.,audit/D-01/site_review.csv,Needs human,,2026-12-06
+AU-04,D-01,4,Class counts,Normal/osteopenia/osteoporosis: 36/154/49 image files; 37/154/49 workbook IDs. Image imbalance 4.28:1; metadata imbalance 4.16:1. Matched folder/diagnosis disagreements: 0.,audit/D-01/class_counts.csv,Problem found,,2026-12-06
+AU-05,D-01,5,Participant identifiers,239 images link to 239 full recorded IDs. Workbook-only ID: N37. Class prefixes encode labels. Unique people cannot be established from these IDs alone.,audit/D-01/participant_summary.json,Done,,2026-12-06
+AU-06,D-01,6,Exact and near-duplicates,"21 byte-identical groups; 8 exact pairs span labels. Combined screen flagged 5,251 pairs, 2,641 across labels. Embedding matches: 28.",audit/D-01/duplicate_summary.json,Problem found,,2026-12-06

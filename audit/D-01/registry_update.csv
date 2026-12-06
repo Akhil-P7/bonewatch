@@ -1,0 +1,2 @@
+Size (as reported),Patient IDs?,Licence / access,Local path / version / hash,Audit status,Notes
+239 images; 240 participant records,"Yes, class-prefixed workbook IDs; identical images appear under different IDs",Public download; CC BY 4.0 on page; research-only restriction in README; clarify,data/raw/; V2; manifest SHA-256 2d05fc04375f1a18b1da6d815f704d317d3d844de6a5d8550ae36f420c177eb4,Checkpoint 2: AU-01–AU-06 reviewed,See audit/D-01/audit_report.md

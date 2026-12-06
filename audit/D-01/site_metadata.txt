@@ -1,0 +1,2 @@
+patient details.xlsx, Sheet2!Z (Site), all rows with Patient Id: 240; distinct values: ['knee'].
+README.txt:2–3,12 identifies knee radiographs. The Z column does not specify the QUS acquisition site. QUS anatomical site and agreement/mismatch with the image site: NOT FOUND.

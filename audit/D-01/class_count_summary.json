@@ -1,0 +1,24 @@
+{
+  "sources": [
+    "manifest.csv (image parent directory)",
+    "Osteoporosis_Knee_X-ray/patient details.xlsx#Sheet2 (Patient Id, Diagnosis)",
+    "D-01 audit prompt (published comparison counts supplied by team; citations NOT FOUND in release)"
+  ],
+  "image_count": 239,
+  "participant_records": 240,
+  "nonparticipant_summary_rows": {
+    "242": "max",
+    "243": "min",
+    "244": "avg"
+  },
+  "unique_metadata_ids": 240,
+  "rows_with_missing_id": [],
+  "matched_comparable_images": 239,
+  "folder_vs_recorded_diagnosis_disagreements": 0,
+  "noncomparable_images": 0,
+  "imbalance_definition": "Largest class count / smallest class count among the three requested classes",
+  "folder_image_imbalance": 4.277777777777778,
+  "metadata_row_imbalance": 4.162162162162162,
+  "diagnosis_source": "Bundled workbook literal or saved formula result, read without recalculation.",
+  "inference": "Internal agreement only. The IDs carry a class prefix (README.txt)."
+}

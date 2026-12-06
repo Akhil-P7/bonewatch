@@ -1,0 +1,13 @@
+Local source archive: fxjm8fb6mw-2.zip
+Archive SHA-256: 7edee57ab1facd8f8b6b34b22bc8a7d19873c2d01ad1c409108a616757b69c13
+Nested ZIP: Osteoporosis Knee X-ray.zip; SHA-256: 2d4d3a139f30c6b89eb123791af54db8c78ea143b3cfc98c3431665e54ace8b3
+Compared to: raw/ (all files; see manifest.csv)
+Nested folder mapping: Osteoporosis Knee X-ray/ -> Osteoporosis_Knee_X-ray/
+Matching payload files by path and SHA-256: 241
+Raw-only: 0; archive-only: 0; digest mismatches: 0; colliding archive paths: 0
+Version inference: V2 (Mendeley release filename and payload comparison)
+Zone.Identifier: Mendeley Data referrer; download URL basename fxjm8fb6mw-2.zip
+Source URL issued: 2026-11-20T00:11:58+05:30
+Archive filesystem creation: 2026-11-20T00:11:59.175940+05:30
+Archive last write: 2026-11-20T00:15:19.664624+05:30
+Download date inference: 2026-11-20 (Asia/Kolkata; signed URL, creation and last write agree)

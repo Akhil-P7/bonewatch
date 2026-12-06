@@ -1,0 +1,28 @@
+{
+  "sources": [
+    "manifest.csv (exact filename stem)",
+    "Osteoporosis_Knee_X-ray/patient details.xlsx#Sheet2 (Patient Id and Diagnosis)",
+    "data/raw/README.txt lines 14-28 (class-specific naming convention)"
+  ],
+  "join": "Exact, case-sensitive match of full filename stem to Patient Id. Retains N, OP and OS prefixes.",
+  "image_count": 239,
+  "record_count": 240,
+  "unique_workbook_ids": 240,
+  "images_matched_to_exactly_one_row": 239,
+  "distinct_linked_ids": 239,
+  "image_match_status": {
+    "matched": 239
+  },
+  "missing_metadata_id_rows": [],
+  "repeated_metadata_ids": {},
+  "repeated_image_stems": {},
+  "ids_without_image": [
+    "N37"
+  ],
+  "distribution": "Keys are counts of matched images, values are counts of distinct workbook IDs.",
+  "images_per_metadata_id": {
+    "0": 1,
+    "1": 239
+  },
+  "inference": "These release IDs link records. They cannot establish that distinct IDs identify different people, including across label classes. The class-bearing filename and ID are potential sources of leakage if used as predictors."
+}

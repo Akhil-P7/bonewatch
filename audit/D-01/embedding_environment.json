@@ -1,0 +1,13 @@
+{
+  "torch": "2.15.0+cpu",
+  "torchvision": "0.29.2+cpu",
+  "pillow": "13.0.0",
+  "numpy": "2.5.4",
+  "weights_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+  "model": "torchvision ResNet-50 IMAGENET1K_V2",
+  "weights_url": "https://download.pytorch.org/models/resnet50-11ad3fa6.pth",
+  "device": "cpu",
+  "preprocessing": "PIL grayscale; bilinear 224x224; grayscale repeated to RGB; ImageNet mean/std",
+  "features": "2048 average-pool activations, L2-normalized; head removed",
+  "images": 239
+}

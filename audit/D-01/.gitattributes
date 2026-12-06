@@ -1,0 +1,2 @@
+# The freeze check compares the canonical CSV bytes and its SHA-256 across platforms.
+manifest.csv text eol=lf

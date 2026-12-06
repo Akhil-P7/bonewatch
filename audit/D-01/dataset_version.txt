@@ -1,0 +1,7 @@
+Dataset: D-01, Knee X-ray Osteoporosis Database
+Requested DOI: 10.17632/fxjm8fb6mw.2
+Local release: V2 (Inference; see archive_provenance.txt)
+Download receipt date: NOT FOUND
+Download date inference: 2026-11-20 (Asia/Kolkata; signed URL, creation and last write agree)
+Raw directory: raw
+SHA-256 of manifest.csv: 2d05fc04375f1a18b1da6d815f704d317d3d844de6a5d8550ae36f420c177eb4

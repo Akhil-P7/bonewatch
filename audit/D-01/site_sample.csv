@@ -1,0 +1,10 @@
+cell,relative_path
+R1C1,Osteoporosis_Knee_X-ray/normal/N16.jpg
+R1C2,Osteoporosis_Knee_X-ray/normal/N10.JPEG
+R1C3,Osteoporosis_Knee_X-ray/normal/N25.jpg
+R2C1,Osteoporosis_Knee_X-ray/osteopenia/OP16.JPEG
+R2C2,Osteoporosis_Knee_X-ray/osteopenia/OP150.jpg
+R2C3,Osteoporosis_Knee_X-ray/osteopenia/OP130.jpg
+R3C1,Osteoporosis_Knee_X-ray/osteoporosis/OS8.jpg
+R3C2,Osteoporosis_Knee_X-ray/osteoporosis/OS15.jpg
+R3C3,Osteoporosis_Knee_X-ray/osteoporosis/OS49.jpg

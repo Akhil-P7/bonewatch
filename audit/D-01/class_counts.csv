@@ -1,0 +1,4 @@
+class,folder_images,linked_ids_by_folder,metadata_rows,metadata_unique_ids,provided_comparison_A,provided_comparison_B,image_minus_A,image_minus_B
+normal,36,36,37,37,37,34,-1,2
+osteopenia,154,154,154,154,154,206,0,-52
+osteoporosis,49,49,49,49,49,69,0,-20
