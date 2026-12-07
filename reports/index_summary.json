@@ -1,0 +1,78 @@
+{
+  "git_commit": "62c3ce1eb8e143a7034cd97af92930b6b1112f0a",
+  "python": "3.14.0",
+  "openpyxl": "3.1.5",
+  "source": "data\\raw\\Osteoporosis_Knee_X-ray\\patient details.xlsx",
+  "excluded_images": 43,
+  "clean_images": 196,
+  "class_counts": {
+    "normal": 27,
+    "osteopenia": 127,
+    "osteoporosis": 42
+  },
+  "class_batch_counts": [
+    {
+      "class": "normal",
+      "batch": "JPEG",
+      "n": 11,
+      "git_commit": "62c3ce1eb8e143a7034cd97af92930b6b1112f0a",
+      "python": "3.14.0",
+      "openpyxl": "3.1.5"
+    },
+    {
+      "class": "normal",
+      "batch": "jpg",
+      "n": 16,
+      "git_commit": "62c3ce1eb8e143a7034cd97af92930b6b1112f0a",
+      "python": "3.14.0",
+      "openpyxl": "3.1.5"
+    },
+    {
+      "class": "osteopenia",
+      "batch": "JPEG",
+      "n": 37,
+      "git_commit": "62c3ce1eb8e143a7034cd97af92930b6b1112f0a",
+      "python": "3.14.0",
+      "openpyxl": "3.1.5"
+    },
+    {
+      "class": "osteopenia",
+      "batch": "jpg",
+      "n": 90,
+      "git_commit": "62c3ce1eb8e143a7034cd97af92930b6b1112f0a",
+      "python": "3.14.0",
+      "openpyxl": "3.1.5"
+    },
+    {
+      "class": "osteoporosis",
+      "batch": "JPEG",
+      "n": 7,
+      "git_commit": "62c3ce1eb8e143a7034cd97af92930b6b1112f0a",
+      "python": "3.14.0",
+      "openpyxl": "3.1.5"
+    },
+    {
+      "class": "osteoporosis",
+      "batch": "jpg",
+      "n": 35,
+      "git_commit": "62c3ce1eb8e143a7034cd97af92930b6b1112f0a",
+      "python": "3.14.0",
+      "openpyxl": "3.1.5"
+    }
+  ],
+  "age_implausible_ids": [
+    "OS27",
+    "OS29"
+  ],
+  "bmi_disagreement_ids": [],
+  "fracture_unknown_ids": [
+    "N36",
+    "OP124",
+    "OP31",
+    "OP37",
+    "OP61",
+    "OP98",
+    "OS16"
+  ],
+  "missing_menopause_age": 127
+}

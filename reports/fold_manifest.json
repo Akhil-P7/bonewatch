@@ -1,0 +1,19 @@
+{
+  "git_commit_at_generation": "62c3ce1eb8e143a7034cd97af92930b6b1112f0a",
+  "python": "3.14.0",
+  "numpy": "2.5.5",
+  "sklearn": "1.9.1",
+  "method": "StratifiedGroupKFold on (label3, batch), SHA-256 grouping",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "n_splits": 5,
+  "rows": 588,
+  "unique_image_ids": 196,
+  "fold_csv_sha256": "723a6e2cdd6a546ef988f5c269965b4ddc2734e2b9c352ec43da55212e0cedc6",
+  "index_csv_sha256": "3ec6d64f9541fc90865461e6f9231a38e735c9418524b2ab2f58b057e89bde53",
+  "cross_fold_sha_groups": 0,
+  "separate_locked_test_set": false
+}

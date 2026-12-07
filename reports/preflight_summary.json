@@ -1,0 +1,29 @@
+{
+  "git_commit": "62c3ce1eb8e143a7034cd97af92930b6b1112f0a",
+  "python": "3.14.0",
+  "numpy": "2.5.5",
+  "pillow": "13.0.0",
+  "raw_files_rehashed": 241,
+  "raw_hash_differences": [],
+  "images_before_exclusion": 239,
+  "excluded_images": 43,
+  "images_after_exclusion": 196,
+  "retained_class_counts": {
+    "normal": 27,
+    "osteopenia": 127,
+    "osteoporosis": 42
+  },
+  "rgb_images": 134,
+  "rgb_unequal_images": 71,
+  "retained_rgb_unequal_images": 62,
+  "max_channel_difference_0_255": 4,
+  "rgb_unequal_by_batch_class": {
+    ".JPEG/normal": 0,
+    ".JPEG/osteopenia": 0,
+    ".JPEG/osteoporosis": 0,
+    ".jpg/normal": 9,
+    ".jpg/osteopenia": 48,
+    ".jpg/osteoporosis": 14
+  },
+  "status": "Paused before preprocessing, fold freezing, or model fitting pending RGB and fracture-field decisions."
+}
