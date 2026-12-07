@@ -1,0 +1,11 @@
+D-01 shortcut probe; normal vs low BMD (osteopenia + osteoporosis)
+Five-fold StratifiedGroupKFold, shuffled seed 42; SHA-256 groups protect exact duplicate pixels across IDs; all rows retained.
+Image-statistics features: width, height, aspect_ratio, bit_depth, file_size_bytes, intensity_mean, intensity_std, near_black_border_fraction
+Age-only and extension-only are separate checks; neither is part of image-statistics model.
+Extension batch prediction uses image statistics as features.
+image_stats_logistic: mean fold AUROC 0.425; pooled OOF AUROC 0.422; fold AUROCs 0.495, 0.568, 0.454, 0.263, 0.347
+image_stats_random_forest: mean fold AUROC 0.557; pooled OOF AUROC 0.557; fold AUROCs 0.651, 0.529, 0.579, 0.437, 0.591
+age_only_logistic: mean fold AUROC 0.946; pooled OOF AUROC 0.940; fold AUROCs 0.980, 0.932, 0.943, 0.901, 0.972
+extension_only_logistic: mean fold AUROC 0.396; pooled OOF AUROC 0.336; fold AUROCs 0.503, 0.580, 0.338, 0.134, 0.425
+batch_from_image_stats_logistic: mean fold AUROC 1.000; pooled OOF AUROC 1.000; fold AUROCs 1.000, 1.000, 1.000, 1.000, 1.000
+batch_from_image_stats_random_forest: mean fold AUROC 1.000; pooled OOF AUROC 1.000; fold AUROCs 1.000, 1.000, 1.000, 1.000, 1.000

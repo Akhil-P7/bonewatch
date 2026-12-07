@@ -1,0 +1,7 @@
+extension,class,n,normal_vs_low_bmd_rate,median_age
+.JPEG,normal,12,0,32.5
+.JPEG,osteopenia,44,1,53.5
+.JPEG,osteoporosis,7,1,70.0
+.jpg,normal,24,0,35.0
+.jpg,osteopenia,110,1,50.0
+.jpg,osteoporosis,42,1,62.5

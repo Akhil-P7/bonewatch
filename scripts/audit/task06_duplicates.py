@@ -109,13 +109,38 @@ def run(raw):
     groups = _UF(len(images))
     runtime = OUT / ".runtime"
     scores = None
-    if (runtime / "resnet50-11ad3fa6.pth").is_file():
+    resnet_status = "Skipped: pretrained weights unavailable locally."
+    cache = runtime / "resnet_cosine.npy"
+    if cache.is_file() and (OUT / "embedding_environment.json").is_file():
         import numpy as np
 
-        subprocess.run(
-            [sys.executable, "-B", str(Path(__file__).with_name("resnet_features.py")), str(raw), str(OUT)], check=True
-        )
-        scores = np.load(runtime / "resnet_cosine.npy", allow_pickle=False)
+        prior = json.loads((OUT / "embedding_environment.json").read_text(encoding="utf-8"))
+        candidate = np.load(cache, allow_pickle=False)
+        if (
+            prior.get("images") == len(images)
+            and prior.get("weights_sha256") == "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca"
+            and candidate.shape == (len(images), len(images))
+            and np.isfinite(candidate).all()
+            and np.allclose(candidate, candidate.T, atol=1e-5)
+            and np.allclose(np.diag(candidate), 1, atol=1e-4)
+        ):
+            scores = candidate
+            resnet_status = "Completed on CPU in prior run; reused validated local cosine cache."
+    if scores is None and (runtime / "resnet50-11ad3fa6.pth").is_file():
+        try:
+            subprocess.run(
+                [sys.executable, "-B", str(Path(__file__).with_name("resnet_features.py")), str(raw), str(OUT)],
+                check=True,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
+                text=True,
+            )
+            import numpy as np
+
+            scores = np.load(cache, allow_pickle=False)
+            resnet_status = "Completed on CPU; see embedding_environment.json."
+        except (subprocess.CalledProcessError, OSError) as exc:
+            resnet_status = f"Skipped: local ResNet worker failed ({type(exc).__name__})."
     hist = {"phash": Counter(), "dhash": Counter()}
     pairs = []
     for i, j in combinations(range(len(images)), 2):
@@ -221,9 +246,7 @@ def run(raw):
         "descending cosine, lower minimum then maximum Hamming distance, paths.",
         interpretation="Proposed screening threshold, unvalidated on D-01. Components are transitive "
         "candidate groups; similarities can reflect anatomy or framing.",
-        resnet50="Completed on CPU; see embedding_environment.json."
-        if scores is not None
-        else "Skipped: pretrained weights unavailable locally.",
+        resnet50=resnet_status,
     )
     (OUT / "duplicate_summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
 

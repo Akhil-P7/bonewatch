@@ -1,0 +1,34 @@
+{
+  "method": "Illustrative GroupShuffleSplit candidate search, seed 42, exact SHA-256 groups, 20% of groups; minimized class-count error across up to 5000 candidates. Not a locked test selection.",
+  "image_counts": {
+    "normal": 36,
+    "osteopenia": 154,
+    "osteoporosis": 49
+  },
+  "target_rounded_test_counts": {
+    "normal": 7,
+    "osteopenia": 31,
+    "osteoporosis": 10
+  },
+  "illustrative_test_counts": {
+    "normal": 7,
+    "osteopenia": 31,
+    "osteoporosis": 10
+  },
+  "illustrative_test_images": 48,
+  "development_images": 191,
+  "test_unique_sha_groups": 44,
+  "development_unique_sha_groups": 173,
+  "cross_split_sha_groups": 0,
+  "precision": {
+    "assumed_auroc": 0.8,
+    "normal_n": 7,
+    "low_bmd_n": 41,
+    "hanley_mcneil_standard_error": 0.0758995607478655,
+    "normal_approximation_95_interval": [
+      0.6512368609341836,
+      0.9487631390658164
+    ],
+    "note": "Illustrative precision only; assumes independent correctly labeled cases, which the observed duplicate conflicts challenge."
+  }
+}

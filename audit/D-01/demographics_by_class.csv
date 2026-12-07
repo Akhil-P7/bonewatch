@@ -1,0 +1,4 @@
+class,records,age_n,age_min,age_median,age_mean,age_max,female,male,other_or_missing
+normal,37,37,23.0,35.0,34.4054054054054,49.0,19,18,0
+osteopenia,154,154,30.0,50.0,51.116883116883116,75.0,95,59,0
+osteoporosis,49,49,17.0,65.0,63.38775510204081,107.0,18,31,0

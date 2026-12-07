@@ -1,0 +1,29 @@
+column,inferred_type,participant_rows,missing,non_numeric_nonmissing,unique_nonmissing,minimum,maximum,top_values
+S.No,numeric,240,0,0,240,1.0,240.0,
+Patient Id,categorical/text,240,0,,240,,,OP1: 1; OP2: 1; OP3: 1; OP4: 1; OP5: 1; OP6: 1; OP7: 1; OP8: 1; OP9: 1; OP10: 1; OP11: 1; OP12: 1
+Joint Pain:,categorical/text,240,0,,2,,,yes: 238; no: 2
+Gender,categorical/text,240,0,,2,,,female: 132; male: 108
+Age,numeric,240,0,0,46,17.0,107.0,
+Menopause Age,numeric,240,157,0,18,28.0,57.0,
+height  (meter),numeric,240,0,0,47,1.3716,1.8288,
+Weight (KG) ,numeric,240,0,0,45,39.0,98.0,
+Smoker,categorical/text,240,0,,2,,,no: 199; yes: 41
+Alcoholic,categorical/text,240,0,,1,,,no: 240
+Diabetic,categorical/text,240,0,,2,,,no: 228; yes: 12
+Hypothyroidism,categorical/text,240,0,,2,,,no: 206; yes: 34
+Number of Pregnancies,numeric,240,116,0,7,1.0,7.0,
+Seizer Disorder,categorical/text,240,0,,2,,,no: 232; yes: 8
+Estrogen Use,categorical/text,240,0,,2,,,no: 229; yes: 11
+Occupation ,categorical/text,240,4,,29,,,h.wife: 115; farmer: 19; teacher: 18; G.E: 18; R.G.E: 11; businesman: 10; shopkeeper: 6; student: 6; labour: 4; businessman: 4; bussinesman: 4; R.g.e: 2
+History of Fracture,categorical/text,240,0,,47,,,no: 169; yes: 5; R.arm: 4; vertebral: 3; R.foot: 3; knee fracture: 3; vertebral fracture: 3; L.knee: 2; left foot: 2; ankle: 2; wrist fracture: 2; foot fracture: 2
+Dialysis:,categorical/text,240,0,,2,,,no: 239; yes: 1
+Family History of Osteoporosis,categorical/text,240,0,,2,,,no: 174; yes: 66
+Maximum Walking distance (km),numeric,240,1,0,15,0.1,10.0,
+Daily Eating habits,categorical/text,240,2,,27,,,"normal: 186; low protiens: 16; low fats: 8; no protiens: 3; no red meat: 2; low sugar: 2; low protien: 1; veg & white meat: 1; low peotien: 1; low protiens, no sour food: 1; no sour food: 1; no fats: 1"
+Medical History,categorical/text,240,0,,82,,,"no: 113; B.P: 13; disk: 9; uterus removed: 6; b.p: 5; G.B removed: 4; G.B rem: 3; uterus rem: 3; scizerian: 3; low B.P: 2; fatty liver, cholestrol: 2; hypertnsn: 2"
+T-score Value,numeric,240,0,0,131,-2.99,-0.16,
+Z-Score Value,numeric,240,0,0,125,-2.99,0.73,
+BMI: ,numeric,240,0,0,201,16.139658064270634,42.75438861224285,
+Site,categorical/text,240,0,,1,,,knee: 240
+Obesity,categorical/text,240,0,,5,,,over weight: 112; obesity: 67; normal weight: 58; overweight: 2; under weight: 1
+Diagnosis,categorical/text,240,0,,3,,,osteopenia: 154; osteoporosis: 49; normal: 37

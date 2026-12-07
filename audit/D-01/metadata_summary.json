@@ -1,0 +1,20 @@
+{
+  "source": "Osteoporosis_Knee_X-ray/patient details.xlsx#Sheet2, participant rows only",
+  "participant_rows": 240,
+  "image_files": 239,
+  "unique_recorded_ids": 240,
+  "image_ids": 239,
+  "duplicate_recorded_ids": [],
+  "workbook_only_ids": [
+    "N37"
+  ],
+  "image_only_ids": [],
+  "ids_with_multiple_images": [],
+  "missing_t_scores": 0,
+  "recorded_vs_workbook_rule_mismatches": 0,
+  "recorded_vs_prompt_who_mismatches": 0,
+  "folder_vs_workbook_rule_mismatches": 0,
+  "exact_minus_one_scores": 0,
+  "exact_minus_two_point_five_scores": 4,
+  "rule_note": "Workbook formula in Sheet2 uses <= -1 for osteopenia. Prompt convention uses >= -1 for normal. WHO applicability to QUS knee-label provenance is unverified."
+}

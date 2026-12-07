@@ -1,0 +1,352 @@
+{
+  "image_count": 239,
+  "extension_counts": {
+    ".JPEG": 63,
+    ".jpg": 176
+  },
+  "exif_date_files": 0,
+  "extension_by_diagnosis_entry": {
+    ".JPEG/literal": 63,
+    ".JPEG/formula": 0,
+    ".jpg/literal": 0,
+    ".jpg/formula": 176
+  },
+  "near_black_definition": "outer 5% of grayscale image width/height; fraction of pixels <=16/255",
+  "cv": "Five-fold StratifiedGroupKFold, shuffled seed 42; SHA-256 groups protect exact duplicate pixels across IDs; all rows retained.",
+  "probe_results": {
+    "image_stats_logistic": {
+      "features": [
+        "width",
+        "height",
+        "aspect_ratio",
+        "bit_depth",
+        "file_size_bytes",
+        "intensity_mean",
+        "intensity_std",
+        "near_black_border_fraction"
+      ],
+      "folds": [
+        {
+          "fold": 1,
+          "train_n": 190,
+          "test_n": 49,
+          "positive_test_n": 41,
+          "negative_test_n": 8,
+          "auroc": 0.4954268292682927
+        },
+        {
+          "fold": 2,
+          "train_n": 192,
+          "test_n": 47,
+          "positive_test_n": 40,
+          "negative_test_n": 7,
+          "auroc": 0.5678571428571428
+        },
+        {
+          "fold": 3,
+          "train_n": 192,
+          "test_n": 47,
+          "positive_test_n": 40,
+          "negative_test_n": 7,
+          "auroc": 0.45357142857142857
+        },
+        {
+          "fold": 4,
+          "train_n": 191,
+          "test_n": 48,
+          "positive_test_n": 41,
+          "negative_test_n": 7,
+          "auroc": 0.26306620209059234
+        },
+        {
+          "fold": 5,
+          "train_n": 191,
+          "test_n": 48,
+          "positive_test_n": 41,
+          "negative_test_n": 7,
+          "auroc": 0.3466898954703833
+        }
+      ],
+      "mean_fold_auroc": 0.4253222996515679,
+      "pooled_oof_auroc": 0.4222085385878489,
+      "positive_n": 203,
+      "negative_n": 36
+    },
+    "image_stats_random_forest": {
+      "features": [
+        "width",
+        "height",
+        "aspect_ratio",
+        "bit_depth",
+        "file_size_bytes",
+        "intensity_mean",
+        "intensity_std",
+        "near_black_border_fraction"
+      ],
+      "folds": [
+        {
+          "fold": 1,
+          "train_n": 190,
+          "test_n": 49,
+          "positive_test_n": 41,
+          "negative_test_n": 8,
+          "auroc": 0.6509146341463414
+        },
+        {
+          "fold": 2,
+          "train_n": 192,
+          "test_n": 47,
+          "positive_test_n": 40,
+          "negative_test_n": 7,
+          "auroc": 0.5285714285714286
+        },
+        {
+          "fold": 3,
+          "train_n": 192,
+          "test_n": 47,
+          "positive_test_n": 40,
+          "negative_test_n": 7,
+          "auroc": 0.5785714285714285
+        },
+        {
+          "fold": 4,
+          "train_n": 191,
+          "test_n": 48,
+          "positive_test_n": 41,
+          "negative_test_n": 7,
+          "auroc": 0.4372822299651568
+        },
+        {
+          "fold": 5,
+          "train_n": 191,
+          "test_n": 48,
+          "positive_test_n": 41,
+          "negative_test_n": 7,
+          "auroc": 0.5905923344947736
+        }
+      ],
+      "mean_fold_auroc": 0.5571864111498258,
+      "pooled_oof_auroc": 0.5572660098522167,
+      "positive_n": 203,
+      "negative_n": 36
+    },
+    "age_only_logistic": {
+      "features": [
+        "age"
+      ],
+      "folds": [
+        {
+          "fold": 1,
+          "train_n": 190,
+          "test_n": 49,
+          "positive_test_n": 41,
+          "negative_test_n": 8,
+          "auroc": 0.9801829268292683
+        },
+        {
+          "fold": 2,
+          "train_n": 192,
+          "test_n": 47,
+          "positive_test_n": 40,
+          "negative_test_n": 7,
+          "auroc": 0.9321428571428573
+        },
+        {
+          "fold": 3,
+          "train_n": 192,
+          "test_n": 47,
+          "positive_test_n": 40,
+          "negative_test_n": 7,
+          "auroc": 0.9428571428571428
+        },
+        {
+          "fold": 4,
+          "train_n": 191,
+          "test_n": 48,
+          "positive_test_n": 41,
+          "negative_test_n": 7,
+          "auroc": 0.9006968641114984
+        },
+        {
+          "fold": 5,
+          "train_n": 191,
+          "test_n": 48,
+          "positive_test_n": 41,
+          "negative_test_n": 7,
+          "auroc": 0.9721254355400697
+        }
+      ],
+      "mean_fold_auroc": 0.9456010452961673,
+      "pooled_oof_auroc": 0.939792008757526,
+      "positive_n": 203,
+      "negative_n": 36
+    },
+    "extension_only_logistic": {
+      "features": [
+        "extension_jpeg"
+      ],
+      "folds": [
+        {
+          "fold": 1,
+          "train_n": 190,
+          "test_n": 49,
+          "positive_test_n": 41,
+          "negative_test_n": 8,
+          "auroc": 0.5030487804878049
+        },
+        {
+          "fold": 2,
+          "train_n": 192,
+          "test_n": 47,
+          "positive_test_n": 40,
+          "negative_test_n": 7,
+          "auroc": 0.5803571428571428
+        },
+        {
+          "fold": 3,
+          "train_n": 192,
+          "test_n": 47,
+          "positive_test_n": 40,
+          "negative_test_n": 7,
+          "auroc": 0.3375
+        },
+        {
+          "fold": 4,
+          "train_n": 191,
+          "test_n": 48,
+          "positive_test_n": 41,
+          "negative_test_n": 7,
+          "auroc": 0.13414634146341464
+        },
+        {
+          "fold": 5,
+          "train_n": 191,
+          "test_n": 48,
+          "positive_test_n": 41,
+          "negative_test_n": 7,
+          "auroc": 0.4250871080139373
+        }
+      ],
+      "mean_fold_auroc": 0.3960278745644599,
+      "pooled_oof_auroc": 0.3364121510673235,
+      "positive_n": 203,
+      "negative_n": 36
+    },
+    "batch_from_image_stats_logistic": {
+      "features": [
+        "width",
+        "height",
+        "aspect_ratio",
+        "bit_depth",
+        "file_size_bytes",
+        "intensity_mean",
+        "intensity_std",
+        "near_black_border_fraction"
+      ],
+      "folds": [
+        {
+          "fold": 1,
+          "train_n": 191,
+          "test_n": 48,
+          "positive_test_n": 13,
+          "negative_test_n": 35,
+          "auroc": 1.0
+        },
+        {
+          "fold": 2,
+          "train_n": 191,
+          "test_n": 48,
+          "positive_test_n": 13,
+          "negative_test_n": 35,
+          "auroc": 1.0
+        },
+        {
+          "fold": 3,
+          "train_n": 191,
+          "test_n": 48,
+          "positive_test_n": 12,
+          "negative_test_n": 36,
+          "auroc": 1.0
+        },
+        {
+          "fold": 4,
+          "train_n": 191,
+          "test_n": 48,
+          "positive_test_n": 13,
+          "negative_test_n": 35,
+          "auroc": 1.0
+        },
+        {
+          "fold": 5,
+          "train_n": 192,
+          "test_n": 47,
+          "positive_test_n": 12,
+          "negative_test_n": 35,
+          "auroc": 1.0
+        }
+      ],
+      "mean_fold_auroc": 1.0,
+      "pooled_oof_auroc": 0.9999999999999999,
+      "positive_n": 63,
+      "negative_n": 176
+    },
+    "batch_from_image_stats_random_forest": {
+      "features": [
+        "width",
+        "height",
+        "aspect_ratio",
+        "bit_depth",
+        "file_size_bytes",
+        "intensity_mean",
+        "intensity_std",
+        "near_black_border_fraction"
+      ],
+      "folds": [
+        {
+          "fold": 1,
+          "train_n": 191,
+          "test_n": 48,
+          "positive_test_n": 13,
+          "negative_test_n": 35,
+          "auroc": 1.0
+        },
+        {
+          "fold": 2,
+          "train_n": 191,
+          "test_n": 48,
+          "positive_test_n": 13,
+          "negative_test_n": 35,
+          "auroc": 1.0
+        },
+        {
+          "fold": 3,
+          "train_n": 191,
+          "test_n": 48,
+          "positive_test_n": 12,
+          "negative_test_n": 36,
+          "auroc": 1.0
+        },
+        {
+          "fold": 4,
+          "train_n": 191,
+          "test_n": 48,
+          "positive_test_n": 13,
+          "negative_test_n": 35,
+          "auroc": 1.0
+        },
+        {
+          "fold": 5,
+          "train_n": 192,
+          "test_n": 47,
+          "positive_test_n": 12,
+          "negative_test_n": 35,
+          "auroc": 1.0
+        }
+      ],
+      "mean_fold_auroc": 1.0,
+      "pooled_oof_auroc": 1.0,
+      "positive_n": 63,
+      "negative_n": 176
+    }
+  }
+}

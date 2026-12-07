@@ -1,0 +1,42 @@
+{
+  "source": "image_stats.csv (all frozen image files); contact_sheet_index.csv (seed-42 visual review)",
+  "images": 239,
+  "sampled_images": 90,
+  "formats": {
+    "JPEG": 239
+  },
+  "extensions": {
+    ".JPEG": 63,
+    ".jpg": 176
+  },
+  "color_modes": {
+    "RGB": 134,
+    "L": 105
+  },
+  "bits_per_channel": {
+    "8": 239
+  },
+  "dimension_counts": {
+    "1024x1024": 63,
+    "1994x2430": 2,
+    "2180x2660": 61,
+    "2362x1994": 1,
+    "2378x1994": 2,
+    "2386x1994": 1,
+    "2398x1994": 1,
+    "2402x1994": 1,
+    "2430x1910": 2,
+    "2430x1958": 1,
+    "2430x1994": 94,
+    "2660x2180": 10
+  },
+  "width_min": 1024,
+  "width_max": 2660,
+  "height_min": 1024,
+  "height_max": 2660,
+  "dicom_files": 0,
+  "exif_acquisition_date_files": 0,
+  "view_review": "All 90 sampled files appear to show frontal knee radiographs. This is visual screening, not original acquisition metadata.",
+  "laterality_review": "Sample includes unilateral and bilateral knees. R/L markers appear on some images; some have no legible side marker. Side cannot be assigned to every file.",
+  "modality_evidence": "Bundled README.txt:2-3,7-9,12 calls them knee X-rays; JPEG decodes and visual review are consistent with conventional radiographs. Original DICOM or device acquisition metadata: NOT FOUND."
+}

@@ -22,5 +22,5 @@
   "ranked_pairs_shown": 50,
   "rule": "Exact SHA-256 or either 64-bit hash has minimum Hamming distance <=8 over four original/mirror combinations or ResNet cosine >=0.95 when available. Ranking: exact, candidate, descending cosine, lower minimum then maximum Hamming distance, paths.",
   "interpretation": "Proposed screening threshold, unvalidated on D-01. Components are transitive candidate groups; similarities can reflect anatomy or framing.",
-  "resnet50": "Completed on CPU; see embedding_environment.json."
+  "resnet50": "Completed on CPU in prior run; reused validated local cosine cache."
 }
