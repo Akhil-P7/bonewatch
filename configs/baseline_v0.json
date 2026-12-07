@@ -1,0 +1,36 @@
+{
+  "dataset": "D-01",
+  "seeds": [42, 43, 44],
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "normal_positive_label": 0,
+  "low_bmd_positive_label": 1,
+  "pca_components": 32,
+  "logistic_C_grid": [0.01, 0.1, 1.0, 10.0],
+  "ridge_alpha_grid": [0.1, 1.0, 10.0, 100.0],
+  "rf_n_estimators": 200,
+  "rf_min_samples_leaf": 3,
+  "rf_max_features": "sqrt",
+  "target_train_sensitivity": 0.9,
+  "bootstrap_resamples": 2000,
+  "bootstrap_seed": 20261208,
+  "processed_batch_probe_features": [
+    "mean", "std", "p10", "median", "p90", "zero_fraction", "black_border_fraction", "entropy"
+  ],
+  "processed_batch_probe_models": ["logistic", "random_forest"],
+  "cnn_batch_probe_model": "PCA32_plus_logistic_C1",
+  "clinical_numeric": [
+    "age", "menopause_age", "menopause_age_missing_or_na", "menopause_age_not_applicable",
+    "pregnancies", "pregnancies_missing", "height_m", "weight_kg", "bmi_recomputed", "walking_km",
+    "joint_pain", "smoker", "diabetic", "hypothyroidism", "seizure_disorder", "estrogen_use",
+    "dialysis", "family_history_osteoporosis", "fracture_any", "fracture_unknown"
+  ],
+  "clinical_categorical": [
+    "sex", "occupation", "fracture_site", "eating_habits", "medical_history", "obesity"
+  ],
+  "feature_exclusions": [
+    "image_id", "path", "sha256", "batch", "label3", "label_bin", "t_score", "z_score",
+    "fracture_raw", "age_implausible", "bmi_source", "bmi_disagreement", "site", "alcoholic"
+  ],
+  "fracture_sensitivity_variants": ["all_non_no_is_one", "drop_fracture_fields"]
+}
