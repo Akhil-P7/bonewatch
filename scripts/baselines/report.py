@@ -328,6 +328,11 @@ configuration SHA-256 `{meta["config_sha256"]}`; Python {meta["python"]}, NumPy 
 pandas {meta["pandas"]}, SciPy {meta["scipy"]}, scikit-learn {meta["sklearn"]},
 openpyxl {meta["openpyxl"]}, Pillow {meta["pillow"]}, PyTorch {meta["torch"]},
 torchvision {meta["torchvision"]}.
+
+Reproduce from the repository root in the configured Python environment with the frozen raw release and verified
+ResNet weights available: `python scripts/baselines/run_all.py`. The command verifies the committed fold hash; it does
+not regenerate or retune the folds. Patient-level predictions, processed arrays and plot PNGs are generated locally
+and excluded from Git.
 """
     (REPORTS / "E-baselines-v0.md").write_text(report, encoding="utf-8")
 

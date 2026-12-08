@@ -1,5 +1,5 @@
 {
-  "git_commit": "62c3ce1eb8e143a7034cd97af92930b6b1112f0a",
+  "git_commit": "67e1d3a5dc7883956c346072b8e423c6a5575e29",
   "python": "3.14.0",
   "numpy": "2.5.5",
   "pillow": "13.0.0",
@@ -25,5 +25,5 @@
     ".jpg/osteopenia": 48,
     ".jpg/osteoporosis": 14
   },
-  "status": "Paused before preprocessing, fold freezing, or model fitting pending RGB and fracture-field decisions."
+  "status": "RGB exceptions retained for uniform grayscale conversion under the team's clarification."
 }

@@ -1,48 +1,48 @@
 fracture_raw,fracture_any,fracture_site,mapping_rule,workbook_count,git_commit,python,openpyxl
-L.ankle,1,other,body-part only,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-L.arm,1,other,body-part only,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-L.elbow,1,other,body-part only,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-"L.elbow,wrist",1,wrist,body-part only,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-L.foot,1,other,body-part only,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-L.knee,1,other,body-part only,2,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-L.leg,1,other,body-part only,2,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-R. wrist ,1,wrist,body-part only,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-R.ankle,1,other,body-part only,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-R.arm,1,other,body-part only,4,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-R.foot,1,other,body-part only,3,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-R.knee ,1,other,body-part only,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-R.leg,1,other,body-part only,2,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-R.shoulder,1,other,body-part only,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-"R.wrist,shoulder",1,wrist,body-part only,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-ankle,1,other,body-part only,2,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-ankle fracture,1,other,explicit fracture,2,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-arm fracture,1,other,explicit fracture,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-both legs,1,other,body-part only,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-collar bone ,1,other,body-part only,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-foot fracture,1,other,explicit fracture,2,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-foot injury,,unknown,ambiguous,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-hand joint,,unknown,ambiguous,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-head,,unknown,ambiguous,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-hip & head fracture,1,hip,explicit fracture,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-hip fracture,1,hip,explicit fracture,2,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-hip injury,,unknown,ambiguous,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-knee fracture,1,other,explicit fracture,3,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-knee replaced,,unknown,ambiguous,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-l.leg,1,other,body-part only,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-lab technician,,unknown,ambiguous,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-left foot,1,other,body-part only,2,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-left knee,1,other,body-part only,2,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-left leg,1,other,body-part only,2,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-lumbar fracture,1,spine,explicit fracture,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-neck fracture,1,other,explicit fracture,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-no,0,unknown,no,169,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-shoulder ,1,other,body-part only,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-shoulder fracture,1,other,explicit fracture,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-spinal injury,,unknown,ambiguous,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-vertebral,1,spine,body-part only,2,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-vertebral ,1,spine,body-part only,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-vertebral fracture,1,spine,explicit fracture,3,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-wrist,1,wrist,body-part only,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-wrist fracture,1,wrist,explicit fracture,2,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-wrist injury,,unknown,ambiguous,1,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
-yes,1,unknown,yes,5,62c3ce1eb8e143a7034cd97af92930b6b1112f0a,3.14.0,3.1.5
+L.ankle,1,other,body-part only,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+L.arm,1,other,body-part only,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+L.elbow,1,other,body-part only,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+"L.elbow,wrist",1,wrist,body-part only,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+L.foot,1,other,body-part only,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+L.knee,1,other,body-part only,2,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+L.leg,1,other,body-part only,2,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+R. wrist ,1,wrist,body-part only,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+R.ankle,1,other,body-part only,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+R.arm,1,other,body-part only,4,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+R.foot,1,other,body-part only,3,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+R.knee ,1,other,body-part only,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+R.leg,1,other,body-part only,2,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+R.shoulder,1,other,body-part only,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+"R.wrist,shoulder",1,wrist,body-part only,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+ankle,1,other,body-part only,2,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+ankle fracture,1,other,explicit fracture,2,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+arm fracture,1,other,explicit fracture,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+both legs,1,other,body-part only,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+collar bone ,1,other,body-part only,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+foot fracture,1,other,explicit fracture,2,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+foot injury,,unknown,ambiguous,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+hand joint,,unknown,ambiguous,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+head,,unknown,ambiguous,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+hip & head fracture,1,hip,explicit fracture,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+hip fracture,1,hip,explicit fracture,2,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+hip injury,,unknown,ambiguous,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+knee fracture,1,other,explicit fracture,3,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+knee replaced,,unknown,ambiguous,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+l.leg,1,other,body-part only,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+lab technician,,unknown,ambiguous,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+left foot,1,other,body-part only,2,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+left knee,1,other,body-part only,2,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+left leg,1,other,body-part only,2,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+lumbar fracture,1,spine,explicit fracture,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+neck fracture,1,other,explicit fracture,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+no,0,unknown,no,169,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+shoulder ,1,other,body-part only,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+shoulder fracture,1,other,explicit fracture,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+spinal injury,,unknown,ambiguous,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+vertebral,1,spine,body-part only,2,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+vertebral ,1,spine,body-part only,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+vertebral fracture,1,spine,explicit fracture,3,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+wrist,1,wrist,body-part only,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+wrist fracture,1,wrist,explicit fracture,2,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+wrist injury,,unknown,ambiguous,1,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5
+yes,1,unknown,yes,5,67e1d3a5dc7883956c346072b8e423c6a5575e29,3.14.0,3.1.5

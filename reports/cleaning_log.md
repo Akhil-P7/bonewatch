@@ -14,4 +14,4 @@ Source: data/raw/Osteoporosis_Knee_X-ray/patient details.xlsx, Sheet2; audit/D-0
 - Free-text occupation, eating habits and medical history: lowercase and collapse whitespace; do not infer clinical meaning from abbreviations or typos.
 - Constant Site and Alcoholic fields remain in the index for provenance but are excluded from modeling. IDs, filenames, batch, Diagnosis, T-score, Z-score and derivatives are never predictors.
 
-Build commit: 62c3ce1eb8e143a7034cd97af92930b6b1112f0a. Python 3.14.0; openpyxl 3.1.5.
+Build commit: 67e1d3a5dc7883956c346072b8e423c6a5575e29. Python 3.14.0; openpyxl 3.1.5.

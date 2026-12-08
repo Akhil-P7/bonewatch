@@ -1,0 +1,32 @@
+{
+  "git_commit": "67e1d3a5dc7883956c346072b8e423c6a5575e29",
+  "split_commit": "1443f98409189ba3605e469eb63180c369313714",
+  "config_sha256": "0eb0ca87dde47c24f3771ba1f7f56ec6cab10d8e844c954e873decc6832e67c4",
+  "folds_sha256": "723a6e2cdd6a546ef988f5c269965b4ddc2734e2b9c352ec43da55212e0cedc6",
+  "python": "3.14.0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "openpyxl": "3.1.5",
+  "pillow": "13.0.0",
+  "torch": "2.15.0+cpu",
+  "torchvision": "0.29.2+cpu",
+  "resnet_weights_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+  "processed_stats_features": [
+    "mean",
+    "std",
+    "p10",
+    "median",
+    "p90",
+    "zero_fraction",
+    "black_border_fraction",
+    "entropy"
+  ],
+  "models": [
+    "processed_stats_logistic",
+    "processed_stats_forest",
+    "cnn_features_pca32_logistic"
+  ],
+  "interpretation": "AUROC above chance means batch style remains detectable after DEC-13 processing."
+}

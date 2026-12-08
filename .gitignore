@@ -7,6 +7,8 @@ data/features/*
 reports/*.png
 reports/*_console.json
 reports/*.log
+reports/*_predictions.csv
+reports/processed_manifest.csv
 !data/raw/.gitkeep
 !data/interim/.gitkeep
 !data/processed/.gitkeep

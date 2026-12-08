@@ -1,0 +1,19 @@
+{
+  "git_commit": "67e1d3a5dc7883956c346072b8e423c6a5575e29",
+  "config_sha256": "0eb0ca87dde47c24f3771ba1f7f56ec6cab10d8e844c954e873decc6832e67c4",
+  "python": "3.14.0",
+  "numpy": "2.5.5",
+  "pillow": "13.0.0",
+  "processed_images": 196,
+  "rgb_unequal_retained": 62,
+  "output_shape": [
+    224,
+    224
+  ],
+  "scaled_range": [
+    0,
+    1
+  ],
+  "transform": "PIL RGB/L to L; centered black square pad; 224x224 bilinear; float32 /255",
+  "network_input": "Repeat channel 3x; normalize with ImageNet mean/std during ResNet extraction"
+}

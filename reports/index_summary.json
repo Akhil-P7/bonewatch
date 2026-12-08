@@ -1,5 +1,5 @@
 {
-  "git_commit": "62c3ce1eb8e143a7034cd97af92930b6b1112f0a",
+  "git_commit": "67e1d3a5dc7883956c346072b8e423c6a5575e29",
   "python": "3.14.0",
   "openpyxl": "3.1.5",
   "source": "data\\raw\\Osteoporosis_Knee_X-ray\\patient details.xlsx",
@@ -15,7 +15,7 @@
       "class": "normal",
       "batch": "JPEG",
       "n": 11,
-      "git_commit": "62c3ce1eb8e143a7034cd97af92930b6b1112f0a",
+      "git_commit": "67e1d3a5dc7883956c346072b8e423c6a5575e29",
       "python": "3.14.0",
       "openpyxl": "3.1.5"
     },
@@ -23,7 +23,7 @@
       "class": "normal",
       "batch": "jpg",
       "n": 16,
-      "git_commit": "62c3ce1eb8e143a7034cd97af92930b6b1112f0a",
+      "git_commit": "67e1d3a5dc7883956c346072b8e423c6a5575e29",
       "python": "3.14.0",
       "openpyxl": "3.1.5"
     },
@@ -31,7 +31,7 @@
       "class": "osteopenia",
       "batch": "JPEG",
       "n": 37,
-      "git_commit": "62c3ce1eb8e143a7034cd97af92930b6b1112f0a",
+      "git_commit": "67e1d3a5dc7883956c346072b8e423c6a5575e29",
       "python": "3.14.0",
       "openpyxl": "3.1.5"
     },
@@ -39,7 +39,7 @@
       "class": "osteopenia",
       "batch": "jpg",
       "n": 90,
-      "git_commit": "62c3ce1eb8e143a7034cd97af92930b6b1112f0a",
+      "git_commit": "67e1d3a5dc7883956c346072b8e423c6a5575e29",
       "python": "3.14.0",
       "openpyxl": "3.1.5"
     },
@@ -47,7 +47,7 @@
       "class": "osteoporosis",
       "batch": "JPEG",
       "n": 7,
-      "git_commit": "62c3ce1eb8e143a7034cd97af92930b6b1112f0a",
+      "git_commit": "67e1d3a5dc7883956c346072b8e423c6a5575e29",
       "python": "3.14.0",
       "openpyxl": "3.1.5"
     },
@@ -55,7 +55,7 @@
       "class": "osteoporosis",
       "batch": "jpg",
       "n": 35,
-      "git_commit": "62c3ce1eb8e143a7034cd97af92930b6b1112f0a",
+      "git_commit": "67e1d3a5dc7883956c346072b8e423c6a5575e29",
       "python": "3.14.0",
       "openpyxl": "3.1.5"
     }

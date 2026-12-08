@@ -1,0 +1,29 @@
+{
+  "git_commit": "67e1d3a5dc7883956c346072b8e423c6a5575e29",
+  "split_commit": "1443f98409189ba3605e469eb63180c369313714",
+  "config_sha256": "0eb0ca87dde47c24f3771ba1f7f56ec6cab10d8e844c954e873decc6832e67c4",
+  "folds_sha256": "723a6e2cdd6a546ef988f5c269965b4ddc2734e2b9c352ec43da55212e0cedc6",
+  "python": "3.14.0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "openpyxl": "3.1.5",
+  "pillow": "13.0.0",
+  "torch": "2.15.0+cpu",
+  "torchvision": "0.29.2+cpu",
+  "resnet_weights_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+  "models": [
+    "R1_z_image",
+    "R2_t_residual_image",
+    "R3_t_age",
+    "R3_t_image_age",
+    "Z_training_mean",
+    "T_residual_training_mean",
+    "T_training_mean"
+  ],
+  "outer_folds": 15,
+  "R2_definition": "Within each outer training fold fit T ~ age, then predict its residual from image features. Inner alpha tuning refits T ~ age inside each inner training split.",
+  "uncertainty": "2000 image-level bootstrap samples, paired across repeats/models",
+  "seconds": 161.26550660002977
+}

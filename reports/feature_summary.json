@@ -1,0 +1,21 @@
+{
+  "git_commit": "e250e037471eb6134f231f5f5c98286021ee52fa",
+  "python": "3.14.0",
+  "numpy": "2.5.4",
+  "torch": "2.15.0+cpu",
+  "torchvision": "0.29.2+cpu",
+  "device": "CPU",
+  "model": "torchvision ResNet-50 IMAGENET1K_V2, average pool, fc=Identity",
+  "weights_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+  "config_sha256": "0eb0ca87dde47c24f3771ba1f7f56ec6cab10d8e844c954e873decc6832e67c4",
+  "processed_fingerprint": "e7e9bda7e3aa011370d47132efece2aafc24a5108ec069c986f7b803735106f0",
+  "feature_file": "data/features/resnet50_224.npy",
+  "feature_sha256": "1567fe8928e2a95f6f7a8ce882b173f6a467e69b0d8e87c6173eec8487013c75",
+  "id_file": "data/features/resnet50_224_ids.csv",
+  "id_sha256": "0280ba23234b81527091463a12730c0d4bf659f4998b3deb2b8da21039287b6f",
+  "shape": [
+    196,
+    2048
+  ],
+  "seconds": 37.63104529998964
+}
