@@ -118,9 +118,7 @@ def run():
             for batch in (".JPEG", ".jpg")
             for label in ("normal", "osteopenia", "osteoporosis")
         },
-        "status": (
-            "Paused before preprocessing, fold freezing, or model fitting pending RGB and fracture-field decisions."
-        ),
+        "status": "RGB exceptions retained for uniform grayscale conversion under the team's clarification.",
     }
     (REPORTS / "preflight_summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     return summary

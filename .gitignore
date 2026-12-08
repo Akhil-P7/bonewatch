@@ -4,6 +4,9 @@ data/interim/*
 data/processed/*
 data/index/*
 data/features/*
+reports/*.png
+reports/*_console.json
+reports/*.log
 !data/raw/.gitkeep
 !data/interim/.gitkeep
 !data/processed/.gitkeep
