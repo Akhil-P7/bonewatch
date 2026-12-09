@@ -1,0 +1,32 @@
+[
+  {
+    "patient_id": "N10",
+    "source": "D-01",
+    "body_site": "knee",
+    "risk_score": 0.07902725785970688,
+    "calibrated_probability": 0.5867859125137329,
+    "threshold": 0.5197458809630512,
+    "model_version": "2afec6505fddcd9a7e9494bd795b19c64a308736",
+    "validated_auroc_with_CI": "0.517 [0.441, 0.594]"
+  },
+  {
+    "patient_id": "N11",
+    "source": "D-01",
+    "body_site": "knee",
+    "risk_score": 0.04759160429239273,
+    "calibrated_probability": 0.5526031851768494,
+    "threshold": 0.5197458809630512,
+    "model_version": "2afec6505fddcd9a7e9494bd795b19c64a308736",
+    "validated_auroc_with_CI": "0.517 [0.441, 0.594]"
+  },
+  {
+    "patient_id": "N12",
+    "source": "D-01",
+    "body_site": "knee",
+    "risk_score": -0.052628904581069946,
+    "calibrated_probability": 0.44187694787979126,
+    "threshold": 0.5197458809630512,
+    "model_version": "2afec6505fddcd9a7e9494bd795b19c64a308736",
+    "validated_auroc_with_CI": "0.517 [0.441, 0.594]"
+  }
+]
