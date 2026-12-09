@@ -16,7 +16,7 @@ import pandas as pd
 import yaml
 from train.storage import digest, save_json
 
-from data.knee import load_records
+from data.knee import load_records, require_dataset
 
 
 def verify(data, suite):
@@ -28,9 +28,10 @@ def verify(data, suite):
     print(f"Verified {len(manifest)} raw files.", flush=True)
 
 
-def context(args):
+def context(args, suite=None):
     config = args.config.resolve()
-    suite = yaml.safe_load(config.read_text())
+    if suite is None:
+        suite = yaml.safe_load(config.read_text())
     configs = {n: yaml.safe_load(config.with_name(n + ".yaml").read_text()) for n in suite["experiments"]}
     data, out = args.data_root.resolve(), args.output_root.resolve()
     recorded = json.loads((ROOT / suite["fold_manifest"]).read_text())
@@ -38,6 +39,7 @@ def context(args):
         if digest(data / suite[k]) != recorded[v]:
             raise RuntimeError(f"Frozen {k} checksum mismatch")
     df = load_records(data, suite)
+    require_dataset(df, suite["dataset"])
     folds = pd.read_csv(data / suite["splits"])
     for _, r in folds.groupby("repeat"):
         if set(r.image_id) != set(df.index) or r.image_id.duplicated().any() or r.fold.nunique() != suite["folds"]:
@@ -83,11 +85,16 @@ def main():
     cli.add_argument("--stage", choices=["sanity", "train", "demo", "report"], default="sanity")
     cli.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
     cli.add_argument("--config", type=Path, default=ROOT / "configs/knee_v1/suite.yaml")
-    cli.add_argument("--data-root", type=Path, default=Path(os.environ.get("DATA_ROOT", ROOT / "data")))
-    cli.add_argument("--output-root", type=Path, default=Path(os.environ.get("OUTPUT_ROOT", ROOT / "outputs/knee_v1")))
+    cli.add_argument("--data-root", type=Path, default=None)
+    cli.add_argument("--output-root", type=Path, default=None)
     cli.add_argument("--verify-only", action="store_true")
     args = cli.parse_args()
-    ctx = context(args)
+    suite = yaml.safe_load(args.config.read_text())
+    args.data_root = args.data_root or Path(os.environ.get("DATA_ROOT") or suite.get("data_root") or ROOT / "data")
+    args.output_root = args.output_root or Path(
+        os.environ.get("OUTPUT_ROOT") or suite.get("output_root") or ROOT / "outputs/knee_v1"
+    )
+    ctx = context(args, suite)
     _, _, out, suite, _ = ctx
     if args.stage != "report" or args.verify_only:
         verify(args.data_root, suite)

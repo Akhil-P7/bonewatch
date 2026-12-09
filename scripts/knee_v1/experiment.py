@@ -7,7 +7,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 from train.storage import put, save_json, seal, valid
 
-from data.knee import partitions
+from data.knee import partitions, require_dataset
 
 
 def logistic(strength):
@@ -66,9 +66,9 @@ def fusion(train, test, cfg, device, seed, folder, base, strength):
 
 
 def train_all(ctx, device):
-    from train.knee import clear_checkpoint, estimate
-
     df, folds, out, suite, configs = ctx
+    require_dataset(df, suite["dataset"])
+    from train.knee import clear_checkpoint, estimate
     for name in suite["experiments"]:
         cfg = configs[name]
         jobs = []

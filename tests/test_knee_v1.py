@@ -97,7 +97,12 @@ def test_restart_and_report(tmp_path, monkeypatch):
     reports.mkdir()
     for name in ["experiment_log_rows.csv", "sanity_v0.md"]:
         (reports / name).write_bytes((ROOT / "reports" / name).read_bytes())
-    save_json(out / "environment.json", {"date": "2000-01-01"})
+    save_json(
+        out / "environment.json",
+        dict(date="2000-01-01", gpu="CPU", python="test", torch="test", torchvision="test", packages={}),
+    )
     report(ctx, tmp_path, "smoke")
     assert (reports / "E-knee-v1.md").is_file()
-    assert len(pd.read_csv(reports / "experiment_log_rows_knee_v1.csv")) == 9
+    rows = pd.read_csv(reports / "experiment_log_rows_knee_v1.csv")
+    assert list(rows["Model / config"]) == names
+    assert list(rows["Exp ID"]) == [f"E-{i:03d}" for i in range(23, 28)]

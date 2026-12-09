@@ -4,10 +4,17 @@ from PIL import Image
 from sklearn.model_selection import StratifiedGroupKFold
 
 
+def require_dataset(frame, expected):
+    if "dataset" not in frame or frame.empty or frame.dataset.isna().any() or not frame.dataset.eq(expected).all():
+        raise ValueError(f"Expected records from exactly one dataset ID: {expected}")
+
+
 def d01(data, cfg):
     df = pd.read_csv(data / cfg["index"])
     df["image"] = [data / cfg["raw"] / p for p in df.path]
     df["patient_id"] = df.image_id  # audited filename-to-participant match
+    if "dataset" in df:
+        require_dataset(df, cfg["dataset"])
     df["dataset"] = cfg["dataset"]
     df["body_site"] = cfg["body_site"]
     df["view"] = cfg["view"]
