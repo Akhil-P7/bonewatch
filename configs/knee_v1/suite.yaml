@@ -1,0 +1,22 @@
+{
+  "dataset": "D-01",
+  "loader": "d01",
+  "index": "index/D-01_clean.csv",
+  "splits": "splits/folds.csv",
+  "raw": "raw",
+  "manifest": "audit/D-01/manifest.csv",
+  "fold_manifest": "reports/fold_manifest.json",
+  "body_site": "knee",
+  "view": "unknown",
+  "seed": 42,
+  "repeats": 3,
+  "folds": 5,
+  "bootstrap": 2000,
+  "experiments": [
+    "A0",
+    "K1",
+    "K2",
+    "K3-224",
+    "K3-448"
+  ]
+}
