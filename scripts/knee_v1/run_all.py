@@ -49,7 +49,7 @@ def context(args):
     return (df, folds, out, suite, configs)
 
 
-def provenance(ctx):
+def provenance(ctx, source_commit=None):
     _, _, out, suite, configs = ctx
     packaged = ROOT / "CODE_COMMIT.txt"
     version = (
@@ -58,16 +58,23 @@ def provenance(ctx):
         else subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
     )
     h = hashlib.sha256(json.dumps([suite, configs], sort_keys=True).encode())
-    for p in sorted(
-        [
-            *(ROOT / "src").rglob("*.py"),
-            *(ROOT / "scripts/knee_v1").glob("*.py"),
-            ROOT / suite["fold_manifest"],
-            ROOT / suite["manifest"],
-            ROOT / "reports/prereg_knee_v1.md",
-        ]
-    ):
-        h.update(p.relative_to(ROOT).as_posix().encode() + b"\0" + p.read_text(encoding="utf-8").encode())
+    sources = [*(ROOT / "src").rglob("*.py"), *(ROOT / "scripts/knee_v1").glob("*.py")]
+    if source_commit:
+        # Reports may evolve after training. Verify the original code with the
+        # active config, preregistration and data manifests before using outputs.
+        tracked = subprocess.check_output(
+            ["git", "ls-tree", "-r", "--name-only", source_commit, "src", "scripts/knee_v1"], cwd=ROOT, text=True
+        ).splitlines()
+        sources = [ROOT / name for name in tracked if name.endswith(".py")]
+    evidence = [ROOT / suite["fold_manifest"], ROOT / suite["manifest"], ROOT / "reports/prereg_knee_v1.md"]
+    for p in sorted(sources + evidence):
+        name = p.relative_to(ROOT).as_posix()
+        if source_commit and p in sources:
+            content = subprocess.check_output(["git", "show", f"{source_commit}:{name}"], cwd=ROOT)
+            content = content.replace(b"\r\n", b"\n")
+        else:
+            content = p.read_text(encoding="utf-8").encode()
+        h.update(name.encode() + b"\0" + content)
     return version, h.hexdigest()
 
 
@@ -97,6 +104,8 @@ def main():
         from results import report
 
         env = json.loads(envfile.read_text())
+        if env["fingerprint"] != fingerprint and env["commit"] == "2afec6505fddcd9a7e9494bd795b19c64a308736":
+            _, fingerprint = provenance(ctx, source_commit=env["commit"])
         if env["fingerprint"] != fingerprint:
             raise RuntimeError("Downloaded outputs belong to a different protocol or code revision")
         report(ctx, ROOT, env["commit"])

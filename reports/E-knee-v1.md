@@ -24,6 +24,11 @@ Mean over three pooled repeats, paired image-level percentile bootstrap 95% inte
 | K3-224 | 0.931 [0.889, 0.966] | 0.850 [0.769, 0.917] | 0.897 [0.852, 0.938] | 0.802 [0.646, 0.933] | -0.008 [-0.016, -0.001] |
 | K3-448 | 0.926 [0.886, 0.962] | 0.810 [0.722, 0.885] | 0.903 [0.859, 0.942] | 0.716 [0.544, 0.861] | -0.013 [-0.023, -0.004] |
 
+## Early stopping
+
+- K1: early stopping selected epochs 1-4 across all 15 outer folds (epoch 1: 8, epoch 2: 4, epoch 3: 2, epoch 4: 1).
+- K2: early stopping selected epochs 1-4 across all 15 outer folds (epoch 1: 8, epoch 2: 4, epoch 3: 1, epoch 4: 2).
+
 ## Stopping rule
 
 Stop D-01 image development. Keep the knee model as a demonstrator until OAI.

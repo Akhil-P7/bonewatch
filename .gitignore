@@ -1,3 +1,4 @@
+/data/
 # Data is never committed (licences, size). Small split files and dataset cards ARE tracked.
 data/raw/*
 data/interim/*

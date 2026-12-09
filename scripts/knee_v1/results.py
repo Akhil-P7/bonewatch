@@ -117,7 +117,7 @@ def demo(ctx, device, version):
 def report(ctx, root, version):
     import shutil
 
-    _, _, out, suite, _ = ctx
+    _, folds, out, suite, _ = ctx
     result, _ = evaluate(ctx)
     dest = out / "demo"
     if not all(valid(dest / f) for f in ["weights.pt", "model_card.md", "flags.json"]):
@@ -147,6 +147,15 @@ def report(ctx, root, version):
     ]
     for name, row in result.items():
         lines.append("| " + " | ".join([name, *map(display, row.values())]) + " |")
+    lines.extend(["", "## Early stopping", ""])
+    for name in ["K1", "K2"]:
+        epochs = [
+            json.loads((out / name / f"r{r}f{f}" / "metrics.json").read_text())["epoch"]
+            for r, f in folds.groupby(["repeat", "fold"]).groups
+        ]
+        counts = ", ".join(f"epoch {e}: {epochs.count(e)}" for e in sorted(set(epochs)))
+        lines.append(f"- {name}: early stopping selected epochs {min(epochs)}-{max(epochs)} "
+                     f"across all {len(epochs)} outer folds ({counts}).")
     lines += [
         "",
         "## Stopping rule",
