@@ -36,3 +36,7 @@ Stop D-01 image development. Keep the knee model as a demonstrator until OAI.
 ## Limits and reuse
 
 27 normal records, batch-identifiable images, uncertain QUS acquisition site and internal evaluation only. The D-10 loader needs its own field mapping, dataset config, manifest and frozen folds. The training loop, backbone factory, evaluation and flags accept the shared schema.
+
+## Model card correction
+
+The model card was amended after the Colab run to document two false alarms among three normal training examples. Corrected card SHA-256: 7094947e2130b46dde9e8b4842f92c0c6cdcce3e700687bb8eb2077d02e7f64d.

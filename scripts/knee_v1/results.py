@@ -117,11 +117,29 @@ def demo(ctx, device, version):
 def report(ctx, root, version):
     import shutil
 
-    _, folds, out, suite, _ = ctx
+    records, folds, out, suite, _ = ctx
     result, _ = evaluate(ctx)
     dest = out / "demo"
     if not all(valid(dest / f) for f in ["weights.pt", "model_card.md", "flags.json"]):
         raise RuntimeError("Download the complete demo outputs and checksums first")
+    card_note = None
+    if version == "2afec6505fddcd9a7e9494bd795b19c64a308736":
+        from train.storage import digest, put
+
+        flags = json.loads((dest / "flags.json").read_text())
+        labels = records.set_index("patient_id").loc[[f["patient_id"] for f in flags], "label_bin"]
+        false_alarms = sum(f["calibrated_probability"] >= f["threshold"] for f in flags)
+        if len(labels) != 3 or labels.ne(0).any() or false_alarms != 2:
+            raise ValueError("Example flags do not match the documented correction")
+        card = dest / "model_card.md"
+        correction = ("Example flags use training records; 2 of 3 healthy examples exceed the "
+                      "threshold (false alarms). Flags illustrate the format only.")
+        content = card.read_text(encoding="utf-8")
+        if correction not in content:
+            put(card, lambda path: path.write_bytes((content.rstrip() + "\n\n" + correction + "\n").encode()))
+            seal(card)
+        card_note = ("The model card was amended after the Colab run to document two false alarms "
+                     "among three normal training examples. Corrected card SHA-256: " + digest(card) + ".")
     folder = root / "models/knee_demo"
     folder.mkdir(parents=True, exist_ok=True)
     for f in ["model_card.md", "flags.json"]:
@@ -168,6 +186,8 @@ def report(ctx, root, version):
         "The D-10 loader needs its own field mapping, dataset config, manifest and frozen folds. "
         "The training loop, backbone factory, evaluation and flags accept the shared schema.",
     ]
+    if card_note:
+        lines.extend(["", "## Model card correction", "", card_note])
     (reports / "E-knee-v1.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     prev = pd.read_csv(reports / "experiment_log_rows.csv")
     last = max(int(i.split("-")[1]) for i in prev["Exp ID"])
