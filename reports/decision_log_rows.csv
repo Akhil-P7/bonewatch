@@ -1,0 +1,4 @@
+Decision ID,Date recorded,Decision,Basis,Scope
+DEC-14,2026-12-10,Stop D-01 knee image development. Retain the model as a demonstrator until OAI.,Neither K3 variant met the preregistered paired AUROC criterion.,D-01 knee
+DEC-15,2026-12-10,"Replace the proposed locked test set with frozen, committed folds.",Three repeats of five folds fixed at 1443f98. Report internal cross-validation.,D-01 evaluation
+DEC-16,2026-12-10,Never load D-01 weights in LUMOS or OAI experiments without a separate preregistration.,Preserve dataset isolation and document any planned weight transfer before training.,"D-01, LUMOS (D-10), OAI"

@@ -191,29 +191,20 @@ def report(ctx, root, version):
     (reports / "E-knee-v1.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     prev = pd.read_csv(reports / "experiment_log_rows.csv")
     last = max(int(i.split("-")[1]) for i in prev["Exp ID"])
-    date = json.loads((out / "environment.json").read_text())["date"]
+    env = json.loads((out / "environment.json").read_text())
+    environment = (f"{env['gpu']}, Python {env['python']}, torch {env['torch']}, "
+                   f"torchvision {env['torchvision']}, "
+                   + ", ".join(f"{pkg} {v}" for pkg, v in env["packages"].items()))
     rows = []
-    for name, row in result.items():
-        for metric in ["AUROC"] if name == "A0" else ["AUROC", "Paired AUROC difference"]:
-            value, lo, hi = row[metric]
-            rows.append(
-                [
-                    f"E-{last + len(rows) + 1:03}",
-                    date,
-                    "F2",
-                    "Image adds signal beyond age",
-                    "Does image information improve discrimination?",
-                    suite["dataset"],
-                    "1443f98",
-                    name,
-                    "42 + registered fold offsets",
-                    version,
-                    metric,
-                    f"{value:.3f}",
-                    f"[{lo:.3f}, {hi:.3f}]",
-                    "No",
-                    "reports/E-knee-v1.md",
-                    decision,
-                ]
-            )
+    for i, (name, row) in enumerate(result.items(), start=last + 1):
+        value, lo, hi = row["AUROC"]
+        notes = f"{environment}. {decision}"
+        if name != "A0":
+            notes += " Paired AUROC difference vs A0: " + display(row["Paired AUROC difference"]) + "."
+        rows.append([
+            f"E-{i:03}", env["date"], "F2", "Image adds signal beyond age",
+            "Does image information improve discrimination?", suite["dataset"], "1443f98", name,
+            "42 + registered fold offsets", version, "AUROC", f"{value:.3f}", f"[{lo:.3f}, {hi:.3f}]",
+            "No", "reports/E-knee-v1.md", notes,
+        ])
     pd.DataFrame(rows, columns=prev.columns).to_csv(reports / "experiment_log_rows_knee_v1.csv", index=False)
