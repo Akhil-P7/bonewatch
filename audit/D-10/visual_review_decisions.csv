@@ -1,0 +1,5 @@
+item,decision,reviewer,date,method
+081/446,not duplicates,Project owner (visual review); Codex (transcription),2026-12-10,visual review on local page; decisions entered manually via instructions (no JSON export)
+681/729,not duplicates (different lateral posture),Project owner (visual review); Codex (transcription),2026-12-10,visual review on local page; decisions entered manually via instructions (no JSON export)
+lumos_x_312_3 and lumos_x_312_4,dynamic lateral views (flexion/extension),Project owner (visual review); Codex (transcription),2026-12-10,visual review on local page; decisions entered manually via instructions (no JSON export)
+Task 7 quality review,Import coded fields. Unanswered fields remain unreviewed.,Akhil Pandey,2026-12-10,"local page task7.html, coded fields only"

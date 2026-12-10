@@ -1,6 +1,6 @@
 dataset,image_a,image_b,strict_candidate,visual_match
-D-10,lumos_x_081_2,lumos_x_446_2,True,pending
-D-10,lumos_x_681_2,lumos_x_729_2,True,pending
+D-10,lumos_x_081_2,lumos_x_446_2,True,no
+D-10,lumos_x_681_2,lumos_x_729_2,True,no
 D-10,lumos_x_229_4,lumos_x_231_2,False,pending
 D-10,lumos_x_431_1,lumos_x_546_1,False,pending
 D-10,lumos_x_012_2,lumos_x_447_2,False,pending

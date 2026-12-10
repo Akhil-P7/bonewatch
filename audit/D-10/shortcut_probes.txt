@@ -1,0 +1,12 @@
+Out-of-fold, image-level AUROC, patient-cluster percentile bootstrap (2000, seed 42). Five patient-grouped folds stratified on three released classes. Batch probes use numeric image statistics only; multiclass AUROC is macro one-versus-rest. Clinical and label probes use logistic regression. Batch probes use random forests. All preprocessing is fitted on training folds.
+dataset                       probe                target  images  patients    auroc   ci_low  ci_high  valid_bootstraps                                                           status
+   D-10                         age               low_bmd    1590       801 0.594647 0.550500 0.636687            2000.0                                                        estimated
+   D-10                         sex               low_bmd    1590       801 0.601754 0.558544 0.643234            2000.0                                                        estimated
+   D-10                         BMI               low_bmd    1590       801 0.616455 0.576241 0.657886            2000.0                                                        estimated
+   D-10                 age_sex_BMI               low_bmd    1590       801 0.734180 0.696802 0.770125            2000.0                                                        estimated
+   D-10            image_statistics               low_bmd    1590       801 0.570981 0.533270 0.607951            2000.0                                                        estimated
+   D-10          batch_Manufacturer          Manufacturer    1590       801 1.000000 1.000000 1.000000            2000.0                                                        estimated
+   D-10 batch_ManufacturerModelName ManufacturerModelName    1590       801 1.000000 1.000000 1.000000            2000.0                                                        estimated
+   D-10          batch_station_code          station_code    1590       801 0.985025 0.976373 0.992655            2000.0                                                        estimated
+   D-10             batch_site_code             site_code    1590       801      NaN      NaN      NaN               NaN                                      not estimable: single level
+   D-10            batch_image_type            image_type    1590       801      NaN      NaN      NaN               NaN not estimable: a held-out patient contains the entire rare class

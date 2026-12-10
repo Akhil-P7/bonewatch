@@ -7,7 +7,7 @@
   "exact_cross_patient": 0,
   "exact_cross_patient_discordant": 0,
   "strict_cross_patient_candidates": 2,
-  "review_status": "strict candidate review pending",
+  "review_status": "strict candidate review complete",
   "near_visually_confirmed": 0,
-  "near_awaiting_review": 2
+  "near_awaiting_review": 0
 }

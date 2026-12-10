@@ -1,6 +1,7 @@
 """CSV headers must not expose personal, temporal, institution, device or DICOM identity fields."""
 
 import csv
+import gzip
 import re
 from pathlib import Path
 
@@ -46,12 +47,18 @@ def test_privacy_keyword_boundaries():
 
 
 def test_all_d10_csv_headers_exclude_identifying_and_temporal_tags():
-    paths = list((ROOT / "audit/D-10").rglob("*.csv"))
+    paths = list((ROOT / "audit/D-10").rglob("*.csv")) + list((ROOT / "audit/D-10").glob("*.csv.gz"))
     assert paths
     for path in paths:
-        with path.open(newline="", encoding="utf-8-sig") as f:
+        opener = gzip.open if path.suffix == ".gz" else open
+        with opener(path, "rt", newline="", encoding="utf-8-sig") as f:
             header = next(csv.reader(f))
-        bad = [c for c in header if prohibited_column(c)]
+        # These two workbook/decision fields are the audit action date only.
+        action_date = {"workbook_rows.csv": "Date", "visual_review_decisions.csv": "date"}.get(path.name)
+        if action_date is not None:
+            with path.open(newline="", encoding="utf-8-sig") as f:
+                assert all(row[action_date] == "2026-12-10" for row in csv.DictReader(f))
+        bad = [c for c in header if c != action_date and prohibited_column(c)]
         assert not bad, (path.relative_to(ROOT), bad)
 
 
@@ -59,7 +66,8 @@ def test_dicom_metadata_has_only_approved_keys_technical_fields_and_codes():
     path = ROOT / "audit/D-10/dicom_metadata.csv"
     allowed = set(
         (
-            "dataset image_id view view_source site_code station_code Manufacturer ManufacturerModelName "
+            "dataset image_id patient_id image_type view view_source site_code station_code "
+            "Manufacturer ManufacturerModelName "
             "Modality BodyPartExamined PhotometricInterpretation ViewPosition Rows Columns BitsAllocated BitsStored "
             "PixelSpacing ImagerPixelSpacing WindowCenter WindowWidth RescaleSlope RescaleIntercept KVP ExposureIndex"
         ).split()

@@ -1,0 +1,11 @@
+dataset,probe,target,images,patients,auroc,ci_low,ci_high,valid_bootstraps,status
+D-10,age,low_bmd,1590,801,0.5946474085200799,0.5504998400066526,0.6366869790254841,2000.0,estimated
+D-10,sex,low_bmd,1590,801,0.6017540633394575,0.5585436784601516,0.6432336484322109,2000.0,estimated
+D-10,BMI,low_bmd,1590,801,0.6164554721242109,0.5762406592897024,0.6578863860636222,2000.0,estimated
+D-10,age_sex_BMI,low_bmd,1590,801,0.7341801738939141,0.6968021259317189,0.7701253838247131,2000.0,estimated
+D-10,image_statistics,low_bmd,1590,801,0.5709814745750186,0.5332700397471162,0.6079505382595002,2000.0,estimated
+D-10,batch_Manufacturer,Manufacturer,1590,801,1.0,1.0,1.0,2000.0,estimated
+D-10,batch_ManufacturerModelName,ManufacturerModelName,1590,801,1.0,1.0,1.0,2000.0,estimated
+D-10,batch_station_code,station_code,1590,801,0.98502521748107,0.9763726114401647,0.9926550280018939,2000.0,estimated
+D-10,batch_site_code,site_code,1590,801,,,,,not estimable: single level
+D-10,batch_image_type,image_type,1590,801,,,,,not estimable: a held-out patient contains the entire rare class

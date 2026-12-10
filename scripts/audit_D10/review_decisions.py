@@ -23,8 +23,14 @@ def import_review(path=None):
     data = json.loads(path.read_text(encoding="utf-8-sig")) if path else {}
     if not isinstance(data, dict) or set(data) - (ids | pair_keys):
         raise ValueError("Unexpected review key; nothing imported")
+    from adjudication import DYNAMIC, REJECTED
+
+    for a, b in REJECTED:
+        data[f"{a}|{b}"] = {"same_radiograph": "no"}
     for key in sorted(ids):
         v = data.get(key, dict(lumbar_spine="", visual_view="", burned_in_text="", types=[]))
+        if key in DYNAMIC:
+            v["visual_view"] = "lateral"
         if (
             set(v) != {"lumbar_spine", "visual_view", "burned_in_text", "types"}
             or v["lumbar_spine"] not in {"", "yes", "no", "uncertain"}

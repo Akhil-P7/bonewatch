@@ -155,6 +155,7 @@ def run():
                             row = dict(
                                 dataset=CONFIG["dataset"],
                                 image_id=p.stem,
+                                patient_id=patient,
                                 view=view,
                                 view_source=source,
                             )

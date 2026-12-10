@@ -1,0 +1,4 @@
+dataset,label,sampled,reviewed,pending,text_present,fraction
+D-10,0,30,30,0,16,0.5333333333333333
+D-10,1,30,30,0,14,0.4666666666666667
+D-10,2,30,30,0,15,0.5

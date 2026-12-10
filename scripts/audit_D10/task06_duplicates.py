@@ -23,12 +23,14 @@ CLASSES = ["normal", "osteopenia", "osteoporosis"]
 
 def records():
     meta = pd.read_csv(OUT / "dicom_metadata.csv").set_index("image_id", verify_integrity=True)
-    listing = pd.DataFrame(image_entries())
+    listing = pd.DataFrame(image_entries())[["dataset", "member_path", "sha256", "zip_name"]]
     listing["image_id"] = [PurePosixPath(s).stem for s in listing.member_path]
     listing["patient_id"] = listing.image_id.str.split("_").str[2].astype(int)
     clinical = pd.read_csv(OUT / "linkage_report.csv").set_index("patient_id", verify_integrity=True)
     listing["label"] = listing.patient_id.map(clinical.Osteoporosis)
-    df = listing.set_index("image_id", verify_integrity=True).join(meta.drop(columns="dataset"), validate="one_to_one")
+    df = listing.set_index("image_id", verify_integrity=True).join(
+        meta.drop(columns=["dataset", "patient_id"], errors="ignore"), validate="one_to_one"
+    )
     if len(df) != 1616 or df[["label", "Modality"]].isna().any().any():
         raise ValueError("Incomplete clinical/image join")
     return df
