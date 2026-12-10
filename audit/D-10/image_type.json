@@ -1,0 +1,27 @@
+{
+  "dataset": "D-10",
+  "images": 1616,
+  "modalities": {
+    "CR": 1500,
+    "DX": 116
+  },
+  "rows_range": [
+    1860,
+    5596
+  ],
+  "columns_range": [
+    1152,
+    3008
+  ],
+  "body_part": {
+    "LSPINE": 1612,
+    "NOT FOUND": 4
+  },
+  "visual_conventional": {
+    "pending": 112
+  },
+  "visual_lumbar": {
+    "pending": 111,
+    "yes": 1
+  }
+}
