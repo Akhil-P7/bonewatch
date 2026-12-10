@@ -23,7 +23,19 @@ def d01(data, cfg):
 
 
 def lumos(data, cfg):
-    raise NotImplementedError("Implement D-10 record mapping when LUMOS is available")
+    from pathlib import Path
+
+    from .lumos_loader import LumosRecords
+
+    if cfg.get("dataset") != "D-10":
+        raise ValueError("Expected D-10 configuration")
+    root = Path(data)
+    return LumosRecords(
+        root / cfg.get("processed", "processed/D-10_1024"),
+        root / cfg.get("raw", "raw/LUMOS"),
+        root / cfg.get("audit", "../audit/D-10"),
+        training_only=cfg.get("training_only", True),
+    ).frame
 
 
 def load_records(data, cfg):
@@ -32,7 +44,8 @@ def load_records(data, cfg):
 
 def partitions(frame, n, seed):
     cv = StratifiedGroupKFold(n_splits=n, shuffle=True, random_state=seed)
-    for train, val in cv.split(frame, frame.label_bin, frame.sha256):
+    groups = frame.patient_id if "dataset" in frame and frame.dataset.eq("D-10").all() else frame.sha256
+    for train, val in cv.split(frame, frame.label_bin, groups):
         yield frame.iloc[train], frame.iloc[val]
 
 
@@ -63,7 +76,12 @@ class ImageRecords:
     def __getitem__(self, i):
         row = self.frame.iloc[i]
         with Image.open(row.image) as src:
-            im = src.convert("L")
+            if row.get("dataset") == "D-10":
+                # D-10 PNGs retain the original stored range in a 16-bit container.
+                scale = 255 / (2 ** int(row.BitsStored) - 1)
+                im = Image.fromarray(np.rint(np.asarray(src, dtype="float32") * scale).clip(0, 255).astype("uint8"))
+            else:
+                im = src.convert("L")
         w, h = im.size
         side = max(w, h)
         square = Image.new("L", (side, side))

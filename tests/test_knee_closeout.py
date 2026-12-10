@@ -63,9 +63,9 @@ def test_source_has_no_windows_drive_paths():
         assert not re.search(r"(?i)\b[a-z]:[\\/]", path.read_text(encoding="utf-8")), path
 
 
-def test_lumos_loader_stub(tmp_path):
+def test_lumos_loader_requires_local_manifest(tmp_path):
     from data.knee import load_records, lumos
 
     assert callable(lumos)
-    with pytest.raises(NotImplementedError, match="D-10 record mapping"):
+    with pytest.raises(FileNotFoundError, match="processed_manifest"):
         load_records(tmp_path, {"loader": "lumos", "dataset": "D-10"})
