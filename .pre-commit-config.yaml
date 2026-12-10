@@ -7,6 +7,11 @@ repos:
       - id: check-yaml
       - id: check-added-large-files
         args: ["--maxkb=500"]   # stops accidental image/data commits
+        exclude: ^audit/D-10/manifest\.csv$
+      - id: check-added-large-files
+        name: check D-10 inventory size
+        files: ^audit/D-10/manifest\.csv$
+        args: ["--maxkb=4882"]
   - repo: https://github.com/astral-sh/ruff-pre-commit
     rev: v0.5.0
     hooks:

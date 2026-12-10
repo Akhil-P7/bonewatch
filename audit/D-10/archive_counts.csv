@@ -1,0 +1,9 @@
+dataset,zip_name,macos_sidecar,directory,dicom_named_file,first_folder,last_folder
+D-10,lumos_x_001_280_dcm.zip,847,280,567,lumos_x_001,lumos_x_280
+D-10,lumos_x_281_540_dcm.zip,782,260,522,lumos_x_281,lumos_x_540
+D-10,lumos_x_541_670_dcm.zip,389,130,259,lumos_x_541,lumos_x_670
+D-10,lumos_x_671_740_dcm.zip,212,70,142,lumos_x_671,lumos_x_740
+D-10,lumos_x_741_670_dcm.zip,90,30,60,lumos_x_741,lumos_x_770
+D-10,lumos_x_771_780_dcm.zip,30,10,20,lumos_x_771,lumos_x_780
+D-10,lumos_x_781_790_dcm.zip,30,10,20,lumos_x_781,lumos_x_790
+D-10,lumos_x_791_803_dcm.zip,39,13,26,lumos_x_791,lumos_x_803

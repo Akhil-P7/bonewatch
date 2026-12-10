@@ -1,0 +1,20 @@
+{
+  "dataset": "D-10",
+  "seed": 42,
+  "meta_dir": "data/raw/LUMOS",
+  "zip_dir": "data/raw/LUMOS/zips",
+  "proc_dir": "data/processed/D-10_1024",
+  "out_dir": "audit/D-10",
+  "md5": {
+    "lumos_clinical_data.xlsx": "23a7ae55ac14f6f8117a88c313e6550c",
+    "README.md": "b38ae1cd8b6953a04ae01733f8a5eb1c",
+    "lumos_x_001_280_dcm.zip": "c521dda08592f7f30b79af56aca9e936",
+    "lumos_x_281_540_dcm.zip": "b447637ce6bd45cd85b72c5560f5a302",
+    "lumos_x_541_670_dcm.zip": "cb3d699e1621eb4724b9d0ad37798757",
+    "lumos_x_671_740_dcm.zip": "62482d4b64a0b04d214c34b65b808402",
+    "lumos_x_741_670_dcm.zip": "93247c3b2861460d3519d9989ccff9db",
+    "lumos_x_771_780_dcm.zip": "6d363cf156fc22040f532e1b2efd384a",
+    "lumos_x_781_790_dcm.zip": "c7d13febcdffdbe928c404d6d5e5f29e",
+    "lumos_x_791_803_dcm.zip": "21ae85bb474ce6bcf900c329fc7eb2c4"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "dataset": "D-10",
+  "archives": 8,
+  "members": 4838,
+  "macos_sidecar": 2419,
+  "directory": 803,
+  "dicom_named_file": 1616,
+  "distinct_patient_folders": 803,
+  "distinct_folders_with_images": 801,
+  "non_directory_members": 4035,
+  "uncompressed_bytes": 16509142653,
+  "md5_files_checked": 10,
+  "md5_mismatches": 0,
+  "readme_xrays": 1620,
+  "archive_minus_readme_xrays": -4,
+  "free_bytes_before": 11857698816,
+  "free_bytes_after": 11853930496,
+  "folders_without_image_members": [
+    "lumos_x_442",
+    "lumos_x_600"
+  ]
+}
