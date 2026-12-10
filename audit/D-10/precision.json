@@ -1,0 +1,8 @@
+{
+  "dataset": "D-10",
+  "assumed_auroc": 0.8,
+  "normal": 288,
+  "low_bmd": 513,
+  "ci_low": 0.7701698629647453,
+  "ci_high": 0.8298301370352548
+}

@@ -1,0 +1,2 @@
+Size (as reported),Patient IDs?,Licence / access,Local path / version / hash,Audit status,Notes
+1620 radiographs reported; 1616 observed; 803 patients,"Yes, released folder/workbook IDs",Public Zenodo; CC BY-NC 4.0,data/raw/LUMOS; first release; manifest SHA-256 f616c924b53b0164cd2f88fd672cd614db7172cffa5b2dd5749736a3f62219dc,"AU-37 to AU-45 assessed; text 90/90, hardware 89/90 assessed",Two clinical-only patients. Released targets; scalar DXA region unresolved. See audit/D-10/audit_report.md.

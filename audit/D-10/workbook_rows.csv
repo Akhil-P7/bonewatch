@@ -1,0 +1,10 @@
+Audit ID,Dataset,Check #,Check,Result,Evidence (file / notebook link),Status,Owner,Date
+AU-37,D-10,1,Source and licence,"Public first Zenodo release, CC BY-NC 4.0. Exact download date unavailable.",audit/D-10/source.md,Done,,2026-12-10
+AU-38,D-10,2,Label provenance,803/803 released classes agree with t_value. Anatomical region unresolved.,audit/D-10/label_region_comparison.csv,Needs human,,2026-12-10
+AU-39,D-10,3,Body site,"LSPINE on 1612/1616 headers. Visual lumbar findings: {'pending': 111, 'yes': 1}.",audit/D-10/visual_review.csv,Needs human,,2026-12-10
+AU-40,D-10,4,Counts and linkage,1616 X-rays / 801 imaged patients; 803 workbook rows. Source reports 1620 X-rays. Folders 442 and 600 have no images.,audit/D-10/linkage_report.csv,Problem found,,2026-12-10
+AU-41,D-10,5,Patient identifiers,Release patient ID joins folders and clinical rows. No identical clinical profiles under different IDs.,audit/D-10/identical_clinical_rows.csv,Done,,2026-12-10
+AU-42,D-10,6,Duplicates,"No cross-patient duplicates after visual review of all candidates (0 exact, 2 near-candidates rejected).",audit/D-10/duplicate_summary.json,Done,,2026-12-10
+AU-43,D-10,7,Image quality and shortcuts,"Station AUROC 0.985 [0.976, 0.993]. All-image station/class p=0.0465. Text reviewed on 90/90 images.",audit/D-10/shortcut_probes.csv,Problem found,,2026-12-10
+AU-44,D-10,8,Clinical fields,"All 803 profiled. Released T vs age -0.184 [-0.252, -0.112].",audit/D-10/correlations.csv,Done,,2026-12-10
+AU-45,D-10,9,Image type,1500 CR / 116 DX. Coded appearance: {'pending': 112}.,audit/D-10/image_type.json,Needs human,,2026-12-10
