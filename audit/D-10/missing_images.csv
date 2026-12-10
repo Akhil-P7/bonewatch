@@ -1,0 +1,3 @@
+dataset,patient_id,excel_row,age,gender,Osteoporosis,folder_link,image_count,image_available
+D-10,442,443,53,Female,1,both,0,False
+D-10,600,601,69,Female,0,both,0,False

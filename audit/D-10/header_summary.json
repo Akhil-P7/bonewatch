@@ -1,0 +1,31 @@
+{
+  "dataset": "D-10",
+  "images": 1616,
+  "views": {
+    "AP": 814,
+    "lateral": 800,
+    "NOT FOUND": 2
+  },
+  "view_evidence": {
+    "SeriesDescription": 1407,
+    "ViewPosition": 207,
+    "NOT FOUND": 2
+  },
+  "body_site": {
+    "LSPINE": 1612,
+    "NOT FOUND": 4
+  },
+  "modalities": {
+    "CR": 1500,
+    "DX": 116
+  },
+  "patient_views": {
+    "both": 788,
+    "AP only": 9,
+    "lateral only": 3,
+    "no image": 2,
+    "incomplete view metadata": 1
+  },
+  "sites": 1,
+  "stations": 4
+}

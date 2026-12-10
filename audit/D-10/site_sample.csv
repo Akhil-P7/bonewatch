@@ -1,0 +1,23 @@
+image_id,dataset,patient_id,view,BodyPartExamined,Modality
+lumos_x_013_1,D-10,13,AP,NOT FOUND,CR
+lumos_x_013_2,D-10,13,lateral,NOT FOUND,CR
+lumos_x_069_1,D-10,69,AP,LSPINE,CR
+lumos_x_081_2,D-10,81,lateral,LSPINE,CR
+lumos_x_134_1,D-10,134,AP,LSPINE,DX
+lumos_x_184_1,D-10,184,AP,LSPINE,CR
+lumos_x_312_3,D-10,312,NOT FOUND,LSPINE,CR
+lumos_x_312_4,D-10,312,NOT FOUND,LSPINE,CR
+lumos_x_400_1,D-10,400,AP,LSPINE,CR
+lumos_x_410_1,D-10,410,AP,LSPINE,CR
+lumos_x_446_2,D-10,446,lateral,LSPINE,CR
+lumos_x_455_2,D-10,455,lateral,LSPINE,CR
+lumos_x_483_1,D-10,483,AP,LSPINE,CR
+lumos_x_496_1,D-10,496,AP,LSPINE,DX
+lumos_x_578_1,D-10,578,AP,LSPINE,CR
+lumos_x_590_1,D-10,590,AP,LSPINE,CR
+lumos_x_681_2,D-10,681,lateral,LSPINE,CR
+lumos_x_693_3,D-10,693,lateral,NOT FOUND,CR
+lumos_x_693_4,D-10,693,AP,NOT FOUND,CR
+lumos_x_709_2,D-10,709,lateral,LSPINE,CR
+lumos_x_729_2,D-10,729,lateral,LSPINE,CR
+lumos_x_788_2,D-10,788,lateral,LSPINE,DX

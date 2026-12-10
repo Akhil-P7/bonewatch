@@ -1,0 +1,9 @@
+image_id,tag,resolution
+lumos_x_001_1,InstitutionName,Institution-level field approved by project owner. Report presence counts; represent institution and station by anonymous codes. Discard original values.
+,AccessionNumber,Approved for aggregate presence counting only; discard values.
+,OperatorsName,Approved for aggregate presence counting only; discard values.
+,StudyDate,Approved for aggregate presence counting only; discard values.
+,SeriesDate,Approved for aggregate presence counting only; discard values.
+,AcquisitionDate,Approved for aggregate presence counting only; discard values.
+,ContentDate,Approved for aggregate presence counting only; discard values.
+,StudyTime,Approved for aggregate presence counting only; discard values.

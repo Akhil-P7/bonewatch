@@ -1,0 +1,3 @@
+dataset,image_a,image_b,label_a,label_b,phash_distance,dhash_distance,exact_pixels,strict_candidate
+D-10,lumos_x_081_2,lumos_x_446_2,osteopenia,osteopenia,6,5,False,True
+D-10,lumos_x_681_2,lumos_x_729_2,normal,osteopenia,6,6,False,True

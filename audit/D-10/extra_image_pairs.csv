@@ -1,0 +1,46 @@
+dataset,patient_id,image_a,image_b,view_a,view_b,same_decoded_pixels,phash_distance,dhash_distance,view_relation,timing
+D-10,82,lumos_x_082_1,lumos_x_082_2,AP,lateral,False,28,24,different,not assessed under privacy decision 2
+D-10,82,lumos_x_082_1,lumos_x_082_3,AP,lateral,False,32,21,different,not assessed under privacy decision 2
+D-10,82,lumos_x_082_1,lumos_x_082_4,AP,lateral,False,32,22,different,not assessed under privacy decision 2
+D-10,82,lumos_x_082_2,lumos_x_082_3,lateral,lateral,False,30,17,same,not assessed under privacy decision 2
+D-10,82,lumos_x_082_2,lumos_x_082_4,lateral,lateral,False,32,8,same,not assessed under privacy decision 2
+D-10,82,lumos_x_082_3,lumos_x_082_4,lateral,lateral,False,30,19,same,not assessed under privacy decision 2
+D-10,91,lumos_x_091_1,lumos_x_091_2,AP,lateral,False,38,25,different,not assessed under privacy decision 2
+D-10,91,lumos_x_091_1,lumos_x_091_3,AP,AP,False,28,16,same,not assessed under privacy decision 2
+D-10,91,lumos_x_091_1,lumos_x_091_4,AP,AP,False,22,24,same,not assessed under privacy decision 2
+D-10,91,lumos_x_091_2,lumos_x_091_3,lateral,AP,False,28,23,different,not assessed under privacy decision 2
+D-10,91,lumos_x_091_2,lumos_x_091_4,lateral,AP,False,32,19,different,not assessed under privacy decision 2
+D-10,91,lumos_x_091_3,lumos_x_091_4,AP,AP,False,24,18,same,not assessed under privacy decision 2
+D-10,131,lumos_x_131_1,lumos_x_131_2,AP,lateral,False,26,21,different,not assessed under privacy decision 2
+D-10,131,lumos_x_131_1,lumos_x_131_3,AP,AP,True,0,0,same,not assessed under privacy decision 2
+D-10,131,lumos_x_131_1,lumos_x_131_4,AP,lateral,False,26,21,different,not assessed under privacy decision 2
+D-10,131,lumos_x_131_2,lumos_x_131_3,lateral,AP,False,26,21,different,not assessed under privacy decision 2
+D-10,131,lumos_x_131_2,lumos_x_131_4,lateral,lateral,True,0,0,same,not assessed under privacy decision 2
+D-10,131,lumos_x_131_3,lumos_x_131_4,AP,lateral,False,26,21,different,not assessed under privacy decision 2
+D-10,229,lumos_x_229_1,lumos_x_229_2,AP,lateral,False,30,21,different,not assessed under privacy decision 2
+D-10,229,lumos_x_229_1,lumos_x_229_3,AP,AP,False,24,13,same,not assessed under privacy decision 2
+D-10,229,lumos_x_229_1,lumos_x_229_4,AP,lateral,False,32,25,different,not assessed under privacy decision 2
+D-10,229,lumos_x_229_2,lumos_x_229_3,lateral,AP,False,36,16,different,not assessed under privacy decision 2
+D-10,229,lumos_x_229_2,lumos_x_229_4,lateral,lateral,False,22,16,same,not assessed under privacy decision 2
+D-10,229,lumos_x_229_3,lumos_x_229_4,AP,lateral,False,34,20,different,not assessed under privacy decision 2
+D-10,312,lumos_x_312_1,lumos_x_312_2,AP,lateral,False,32,28,different,not assessed under privacy decision 2
+D-10,312,lumos_x_312_1,lumos_x_312_3,AP,NOT FOUND,False,34,26,unknown,not assessed under privacy decision 2
+D-10,312,lumos_x_312_1,lumos_x_312_4,AP,NOT FOUND,False,28,28,unknown,not assessed under privacy decision 2
+D-10,312,lumos_x_312_2,lumos_x_312_3,lateral,NOT FOUND,False,22,10,unknown,not assessed under privacy decision 2
+D-10,312,lumos_x_312_2,lumos_x_312_4,lateral,NOT FOUND,False,18,12,unknown,not assessed under privacy decision 2
+D-10,312,lumos_x_312_3,lumos_x_312_4,NOT FOUND,NOT FOUND,False,32,18,unknown,not assessed under privacy decision 2
+D-10,349,lumos_x_349_1,lumos_x_349_2,AP,lateral,False,24,33,different,not assessed under privacy decision 2
+D-10,349,lumos_x_349_1,lumos_x_349_3,AP,AP,False,28,29,same,not assessed under privacy decision 2
+D-10,349,lumos_x_349_1,lumos_x_349_4,AP,AP,True,0,0,same,not assessed under privacy decision 2
+D-10,349,lumos_x_349_2,lumos_x_349_3,lateral,AP,False,26,18,different,not assessed under privacy decision 2
+D-10,349,lumos_x_349_2,lumos_x_349_4,lateral,AP,False,24,33,different,not assessed under privacy decision 2
+D-10,349,lumos_x_349_3,lumos_x_349_4,AP,AP,False,28,29,same,not assessed under privacy decision 2
+D-10,639,lumos_x_639_1,lumos_x_639_2,AP,lateral,False,24,19,different,not assessed under privacy decision 2
+D-10,639,lumos_x_639_1,lumos_x_639_3,AP,AP,False,24,19,same,not assessed under privacy decision 2
+D-10,639,lumos_x_639_2,lumos_x_639_3,lateral,AP,False,34,20,different,not assessed under privacy decision 2
+D-10,693,lumos_x_693_1,lumos_x_693_2,AP,lateral,False,32,26,different,not assessed under privacy decision 2
+D-10,693,lumos_x_693_1,lumos_x_693_3,AP,lateral,False,38,31,different,not assessed under privacy decision 2
+D-10,693,lumos_x_693_1,lumos_x_693_4,AP,AP,False,28,30,same,not assessed under privacy decision 2
+D-10,693,lumos_x_693_2,lumos_x_693_3,lateral,lateral,False,28,25,same,not assessed under privacy decision 2
+D-10,693,lumos_x_693_2,lumos_x_693_4,lateral,AP,False,26,26,different,not assessed under privacy decision 2
+D-10,693,lumos_x_693_3,lumos_x_693_4,lateral,AP,False,32,29,different,not assessed under privacy decision 2

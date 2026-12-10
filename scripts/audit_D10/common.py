@@ -33,7 +33,7 @@ def write_csv(name, fields, rows):
 def environment():
     OUT.mkdir(parents=True, exist_ok=True)
     lines = [f"Python: {platform.python_version()}", f"Seed: {CONFIG['seed']}"]
-    for name in ("pydicom", "numpy", "pandas", "scikit-learn", "Pillow", "openpyxl"):
+    for name in ("pydicom", "numpy", "pandas", "scikit-learn", "Pillow", "openpyxl", "scipy", "ImageHash"):
         try:
             v = version(name)
         except PackageNotFoundError:

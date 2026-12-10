@@ -1,0 +1,13 @@
+{
+  "dataset": "D-10",
+  "images": 1616,
+  "patients": 801,
+  "cross_patient_pairs": 1304083,
+  "exact_pairs": 3,
+  "exact_cross_patient": 0,
+  "exact_cross_patient_discordant": 0,
+  "strict_cross_patient_candidates": 2,
+  "review_status": "strict candidate review pending",
+  "near_visually_confirmed": 0,
+  "near_awaiting_review": 2
+}

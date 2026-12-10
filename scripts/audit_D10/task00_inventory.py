@@ -4,27 +4,32 @@ import hashlib
 import json
 import re
 import shutil
+import sys
 import time
 from collections import Counter
+from pathlib import PurePosixPath
 from zipfile import ZipFile
 
-from common import CONFIG, META, OUT, ZIPS, environment, verify_md5, write_csv
+from common import CONFIG, META, OUT, ROOT, ZIPS, environment, verify_md5, write_csv
 from openpyxl import load_workbook
 
 # Match only the anonymous structural IDs documented for this release.
 PATIENT = re.compile(r"lumos_x_(\d{3})/", re.I)
 IMAGE = re.compile(r"lumos_x_(\d{3})/lumos_x_(\d{3})_(\d+)\.dcm", re.I)
-SIDECAR = re.compile(r"__MACOSX/(?:\._lumos_x_\d{3}|lumos_x_\d{3}/\._lumos_x_\d{3}_\d+\.dcm)", re.I)
+
+
+def is_sidecar(path):
+    return path.startswith("__MACOSX/") or PurePosixPath(path).name.startswith("._")
 
 
 def classify(path):
+    if is_sidecar(path):
+        return "macos_sidecar"
     if PATIENT.fullmatch(path):
         return "directory"
     m = IMAGE.fullmatch(path)
     if m and m[1] == m[2]:
         return "dicom_named_file"
-    if SIDECAR.fullmatch(path):
-        return "macos_sidecar"
     raise ValueError("Unexpected archive member naming pattern; review before publishing member paths.")
 
 
@@ -60,6 +65,7 @@ def inventory():
                         size_bytes=member.file_size,
                         sha256=sha,
                         member_kind=kind,
+                        is_sidecar=is_sidecar(path),
                     )
                 )
                 tree.append("  " + path)
@@ -105,6 +111,9 @@ def inventory():
 
 
 def workbook():
+    sys.path.insert(0, str(ROOT / "src"))
+    from data.lumos_loader import column_role
+
     path = META / "lumos_clinical_data.xlsx"
     wb = load_workbook(path, read_only=True, data_only=True)
     sheets = []
@@ -113,7 +122,15 @@ def workbook():
             values = sheet.values
             header = next(values)
             rows = sum(any(v is not None for v in row) for row in values)
-            sheets.append(dict(sheet=sheet.title, nonempty_data_rows=rows, header_row=1, columns=list(header)))
+            sheets.append(
+                dict(
+                    sheet=sheet.title,
+                    nonempty_data_rows=rows,
+                    header_row=1,
+                    columns=list(header),
+                    column_roles={k: column_role(k) for k in header},
+                )
+            )
     finally:
         wb.close()
     (OUT / "workbook_schema.json").write_text(

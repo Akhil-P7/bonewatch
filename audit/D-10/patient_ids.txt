@@ -1,0 +1,1 @@
+Source: meta workbook and manifest.csv. 803 rows, 803 distinct clinical IDs. 803 IDs match a numbered patient folder. 0 records have identical complete profiles across demographics and DXA columns (missing values compared in matching positions). Matching profiles alone cannot establish identity. A patient is the proposed grouping unit; duplicate-image review is pending.

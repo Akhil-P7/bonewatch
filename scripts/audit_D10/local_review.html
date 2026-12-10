@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src file: 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<title>LUMOS · Checkpoint 2</title>
+<style>body{font:16px/1.45 system-ui,sans-serif;margin:auto;max-width:1040px;padding:20px;color:#19272d;background:#f6f7f6}header{position:sticky;top:0;background:#f6f7f6;padding:10px 0;border-bottom:1px solid #bcc5c5}button,select{font:inherit;padding:4px}article{background:white;border:1px solid #ccd5d3;padding:16px;margin:12px 0}img{width:42%;height:320px;object-fit:contain;background:#161b1d;margin-right:4px}label{display:inline-block;margin:6px}fieldset{border:1px solid #d2d8d7}button{cursor:pointer}nav a{margin-right:15px}</style>
+<h1>LUMOS local review</h1><header><nav><a href="#pairs">Closest pairs</a><a href="#site">Body site and views</a><button id="save">Save review selections</button></nav><span id="status"></span></header>
+<p>Click an image to enlarge it. Compare anatomy, positioning, and field of view. Record only the categories shown. Save selections as JSON before closing. The JSON contains release IDs and choices only.</p>
+<h2 id="pairs">Cross-patient pairs</h2><p>A pair needs both distances ≤ 6 and visual confirmation to qualify as a near-duplicate. The closest 30 are included for comparison.</p>{{PAIRS}}
+<h2 id="site">Individual images</h2><p>Check the lumbar anatomy and projection. For visible text select its type without transcribing it.</p>{{IMAGES}}
+<script>
+const cards=[...document.querySelectorAll('article')];
+const storageKey='bonewatch-d10-cp2-v1';
+function selections(){return Object.fromEntries(cards.map(card=>[card.dataset.id,Object.fromEntries([
+  ...[...card.querySelectorAll('select')].map(s=>[s.dataset.key,s.value]),
+  ...(card.querySelector('fieldset')?[['types',[...card.querySelectorAll('input:checked')].map(c=>c.value)]]:[])
+])]));}
+let prior={};try{prior=JSON.parse(localStorage.getItem(storageKey)||'{}');}catch{}
+for(const card of cards){const old=prior[card.dataset.id]||{};for(const s of card.querySelectorAll('select'))s.value=old[s.dataset.key]||'';
+  for(const c of card.querySelectorAll('input'))c.checked=(old.types||[]).includes(c.value);}
+document.addEventListener('change',()=>{try{localStorage.setItem(storageKey,JSON.stringify(selections()));}catch{}});
+document.getElementById('save').onclick=()=>{const data=selections();for(const card of cards){
+ const fields=data[card.dataset.id];if('types' in fields && ((fields.burned_in_text==='yes')!==(fields.types.length>0))){
+ document.getElementById('status').textContent='Check burned-in text types for '+card.dataset.id;card.scrollIntoView();return;}}
+ const link=document.createElement('a');const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));
+ link.href=url;link.download='d10-checkpoint2-review.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
+ document.getElementById('status').textContent='Saved selections. Pending fields can be completed later.';};
+</script></html>

@@ -1,0 +1,4 @@
+dataset,image_a,image_b,same_patient,label_agrees
+D-10,lumos_x_131_1,lumos_x_131_3,True,True
+D-10,lumos_x_131_2,lumos_x_131_4,True,True
+D-10,lumos_x_349_1,lumos_x_349_4,True,True
