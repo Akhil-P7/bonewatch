@@ -1,0 +1,13 @@
+{
+  "dataset": "D-10",
+  "sample_images": 20,
+  "sample_bytes": 23499494,
+  "estimated_bytes": 1898759115,
+  "estimated_minutes": 7.519894669336111,
+  "free_bytes_before": 13157593088,
+  "reserve_bytes": 3000000000,
+  "images": 1616,
+  "png_bytes": 1782109627,
+  "directory_bytes": 1782647161,
+  "free_bytes_after": 11105861632
+}
